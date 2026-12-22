@@ -1,0 +1,1576 @@
+{
+  "version": 1,
+  "id": "visual-gallery",
+  "brand": "marma360",
+  "viewport": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "scenes": [
+    {
+      "id": "background-1",
+      "engine": "polygon-2d",
+      "duration": 38,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "gallery-board",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "SolidBackground",
+          "start": 0,
+          "end": 37
+        },
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 37,
+          "text": "SolidBackground",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "background-2",
+      "engine": "polygon-2d",
+      "duration": 38,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "gallery-board",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "GradientBackground",
+          "start": 0,
+          "end": 37
+        },
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 37,
+          "text": "GradientBackground",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "background-3",
+      "engine": "polygon-2d",
+      "duration": 38,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "gallery-board",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "ImageBackground",
+          "start": 0,
+          "end": 37,
+          "media": [
+            "clay-card"
+          ]
+        },
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 37,
+          "text": "ImageBackground",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "background-4",
+      "engine": "polygon-2d",
+      "duration": 38,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "gallery-board",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "VideoBackground",
+          "start": 0,
+          "end": 37,
+          "media": [
+            "motion"
+          ]
+        },
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 37,
+          "text": "VideoBackground",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "background-5",
+      "engine": "polygon-2d",
+      "duration": 38,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "gallery-board",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "TextureBackground",
+          "start": 0,
+          "end": 37
+        },
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 37,
+          "text": "TextureBackground",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual-1",
+      "engine": "polygon-2d",
+      "duration": 55,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "gallery-board",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 54,
+          "text": "CinematicImage  /  AIVideoClip",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "CinematicImage",
+          "start": 0,
+          "end": 54,
+          "media": [
+            "clay-card"
+          ],
+          "box": {
+            "x": 12,
+            "y": 23,
+            "w": 76,
+            "h": 30
+          }
+        },
+        {
+          "kind": "AIVideoClip",
+          "start": 0,
+          "end": 54,
+          "media": [
+            "motion"
+          ],
+          "box": {
+            "x": 12,
+            "y": 57,
+            "w": 76,
+            "h": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual-2",
+      "engine": "polygon-2d",
+      "duration": 55,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "gallery-board",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 54,
+          "text": "ProductShowcase  /  ImageSlideshow",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "ProductShowcase",
+          "start": 0,
+          "end": 54,
+          "media": [
+            "clay-card"
+          ],
+          "text": "Clay vessel",
+          "box": {
+            "x": 12,
+            "y": 23,
+            "w": 76,
+            "h": 30
+          }
+        },
+        {
+          "kind": "ImageSlideshow",
+          "start": 0,
+          "end": 54,
+          "media": [
+            "clay-card",
+            "blue-card"
+          ],
+          "box": {
+            "x": 12,
+            "y": 57,
+            "w": 76,
+            "h": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual-3",
+      "engine": "polygon-2d",
+      "duration": 55,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "gallery-board",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 54,
+          "text": "SplitScreen  /  BeforeAfter",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "SplitScreen",
+          "start": 0,
+          "end": 54,
+          "media": [
+            "clay-card",
+            "blue-card"
+          ],
+          "box": {
+            "x": 12,
+            "y": 23,
+            "w": 76,
+            "h": 30
+          }
+        },
+        {
+          "kind": "BeforeAfter",
+          "start": 0,
+          "end": 54,
+          "media": [
+            "clay-card",
+            "blue-card"
+          ],
+          "text": "Before / after",
+          "box": {
+            "x": 12,
+            "y": 57,
+            "w": 76,
+            "h": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual-4",
+      "engine": "polygon-2d",
+      "duration": 55,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "gallery-board",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 54,
+          "text": "AnimatedMap",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "AnimatedMap",
+          "start": 0,
+          "end": 54,
+          "box": {
+            "x": 12,
+            "y": 23,
+            "w": 76,
+            "h": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "commentary-1",
+      "engine": "polygon-2d",
+      "duration": 54,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "gallery-board",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 53,
+          "text": "Commentary",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "CinematicImage",
+          "start": 0,
+          "end": 53,
+          "media": [
+            "clay-card"
+          ],
+          "box": {
+            "x": 18,
+            "y": 28,
+            "w": 64,
+            "h": 40
+          }
+        },
+        {
+          "kind": "Arrow",
+          "start": 0,
+          "end": 53,
+          "text": "Arrow",
+          "box": {
+            "x": 13,
+            "y": 33,
+            "w": 28,
+            "h": 18
+          }
+        },
+        {
+          "kind": "Spotlight",
+          "start": 9,
+          "end": 53,
+          "text": "Spotlight",
+          "box": {
+            "x": 42,
+            "y": 26,
+            "w": 43,
+            "h": 32
+          }
+        },
+        {
+          "kind": "Highlight",
+          "start": 18,
+          "end": 53,
+          "text": "Highlight",
+          "box": {
+            "x": 37,
+            "y": 58,
+            "w": 44,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "commentary-2",
+      "engine": "polygon-2d",
+      "duration": 54,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "gallery-board",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 53,
+          "text": "Commentary",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "CinematicImage",
+          "start": 0,
+          "end": 53,
+          "media": [
+            "clay-card"
+          ],
+          "box": {
+            "x": 18,
+            "y": 28,
+            "w": 64,
+            "h": 40
+          }
+        },
+        {
+          "kind": "FactCallout",
+          "start": 0,
+          "end": 53,
+          "text": "FactCallout",
+          "box": {
+            "x": 13,
+            "y": 33,
+            "w": 28,
+            "h": 18
+          }
+        },
+        {
+          "kind": "LocationMarker",
+          "start": 9,
+          "end": 53,
+          "text": "LocationMarker",
+          "box": {
+            "x": 42,
+            "y": 26,
+            "w": 43,
+            "h": 32
+          }
+        },
+        {
+          "kind": "FeaturePointer",
+          "start": 18,
+          "end": 53,
+          "text": "FeaturePointer",
+          "box": {
+            "x": 37,
+            "y": 58,
+            "w": 44,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "atmosphere-1",
+      "engine": "polygon-2d",
+      "duration": 54,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "cinematic-courtyard",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 53,
+          "text": "Vignette  /  ColorOverlay  /  LightLeak",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "Vignette",
+          "start": 0,
+          "end": 53,
+          "amount": 0.62
+        },
+        {
+          "kind": "ColorOverlay",
+          "start": 10,
+          "end": 53,
+          "amount": 0.62
+        },
+        {
+          "kind": "LightLeak",
+          "start": 20,
+          "end": 53,
+          "amount": 0.62
+        }
+      ]
+    },
+    {
+      "id": "atmosphere-2",
+      "engine": "polygon-2d",
+      "duration": 54,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "cinematic-courtyard",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 53,
+          "text": "FilmGrain  /  Particles  /  Fog",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "FilmGrain",
+          "start": 0,
+          "end": 53,
+          "amount": 0.62
+        },
+        {
+          "kind": "Particles",
+          "start": 10,
+          "end": 53,
+          "amount": 0.62
+        },
+        {
+          "kind": "Fog",
+          "start": 20,
+          "end": 53,
+          "amount": 0.62
+        }
+      ]
+    },
+    {
+      "id": "typography-1",
+      "engine": "polygon-2d",
+      "duration": 50,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 49,
+          "text": "HookText  /  CinematicTitle",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "HookText",
+          "start": 0,
+          "end": 49,
+          "text": "Why does the water stay cool?",
+          "box": {
+            "x": 10,
+            "y": 30,
+            "w": 80,
+            "h": 22
+          }
+        },
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 49,
+          "text": "மண் பானையின் ரகசியம்",
+          "box": {
+            "x": 10,
+            "y": 58,
+            "w": 80,
+            "h": 22
+          }
+        }
+      ]
+    },
+    {
+      "id": "typography-2",
+      "engine": "polygon-2d",
+      "duration": 50,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 49,
+          "text": "KineticText  /  FactReveal",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "KineticText",
+          "start": 0,
+          "end": 49,
+          "text": "Water evaporates into the air",
+          "box": {
+            "x": 10,
+            "y": 30,
+            "w": 80,
+            "h": 22
+          }
+        },
+        {
+          "kind": "FactReveal",
+          "start": 0,
+          "end": 49,
+          "text": "Cooling depends on humidity",
+          "box": {
+            "x": 10,
+            "y": 58,
+            "w": 80,
+            "h": 22
+          }
+        }
+      ]
+    },
+    {
+      "id": "typography-3",
+      "engine": "polygon-2d",
+      "duration": 50,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 49,
+          "text": "NumberCounter  /  PriceReveal",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "NumberCounter",
+          "start": 0,
+          "end": 49,
+          "text": "illustrated example",
+          "value": 100,
+          "box": {
+            "x": 10,
+            "y": 30,
+            "w": 80,
+            "h": 22
+          }
+        },
+        {
+          "kind": "PriceReveal",
+          "start": 0,
+          "end": 49,
+          "text": "₹499 · demo price",
+          "box": {
+            "x": 10,
+            "y": 58,
+            "w": 80,
+            "h": 22
+          }
+        }
+      ]
+    },
+    {
+      "id": "typography-4",
+      "engine": "polygon-2d",
+      "duration": 50,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 49,
+          "text": "FeatureList  /  CallToAction",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "FeatureList",
+          "start": 0,
+          "end": 49,
+          "items": [
+            "Glazed rim",
+            "Porous wall",
+            "Wide base"
+          ],
+          "box": {
+            "x": 10,
+            "y": 30,
+            "w": 80,
+            "h": 22
+          }
+        },
+        {
+          "kind": "CallToAction",
+          "start": 0,
+          "end": 49,
+          "text": "See the mechanism",
+          "box": {
+            "x": 10,
+            "y": 58,
+            "w": 80,
+            "h": 22
+          }
+        }
+      ]
+    },
+    {
+      "id": "captions-1",
+      "engine": "polygon-2d",
+      "duration": 52,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "cinematic-courtyard",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 51,
+          "text": "WordByWordCaption  /  HighlightedCaption",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "WordByWordCaption",
+          "start": 0,
+          "end": 51,
+          "words": [
+            {
+              "text": "வெயில்",
+              "from": 6,
+              "to": 14
+            },
+            {
+              "text": "கொளுத்துது.",
+              "from": 14,
+              "to": 35
+            }
+          ],
+          "box": {
+            "x": 14,
+            "y": 32,
+            "w": 72,
+            "h": 17
+          }
+        },
+        {
+          "kind": "HighlightedCaption",
+          "start": 0,
+          "end": 51,
+          "words": [
+            {
+              "text": "வெயில்",
+              "from": 6,
+              "to": 14
+            },
+            {
+              "text": "கொளுத்துது.",
+              "from": 14,
+              "to": 35
+            }
+          ],
+          "box": {
+            "x": 14,
+            "y": 62,
+            "w": 72,
+            "h": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "captions-2",
+      "engine": "polygon-2d",
+      "duration": 52,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "cinematic-courtyard",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 51,
+          "text": "BilingualCaption  /  KaraokeCaption",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "BilingualCaption",
+          "start": 0,
+          "end": 51,
+          "words": [
+            {
+              "text": "வெயில்",
+              "from": 6,
+              "to": 14
+            },
+            {
+              "text": "கொளுத்துது.",
+              "from": 14,
+              "to": 35
+            }
+          ],
+          "secondary": "It’s scorching outside.",
+          "box": {
+            "x": 14,
+            "y": 32,
+            "w": 72,
+            "h": 17
+          }
+        },
+        {
+          "kind": "KaraokeCaption",
+          "start": 0,
+          "end": 51,
+          "words": [
+            {
+              "text": "வெயில்",
+              "from": 6,
+              "to": 14
+            },
+            {
+              "text": "கொளுத்துது.",
+              "from": 14,
+              "to": 35
+            }
+          ],
+          "box": {
+            "x": 14,
+            "y": 62,
+            "w": 72,
+            "h": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "branding-1",
+      "engine": "polygon-2d",
+      "duration": 49,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 48,
+          "text": "Brand configuration",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "BrandLogo",
+          "start": 0,
+          "end": 48,
+          "box": {
+            "x": 12,
+            "y": 31,
+            "w": 76,
+            "h": 13
+          }
+        },
+        {
+          "kind": "Watermark",
+          "start": 0,
+          "end": 48,
+          "box": {
+            "x": 12,
+            "y": 47,
+            "w": 76,
+            "h": 13
+          }
+        },
+        {
+          "kind": "SocialHandle",
+          "start": 0,
+          "end": 48,
+          "box": {
+            "x": 12,
+            "y": 63,
+            "w": 76,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "branding-2",
+      "engine": "polygon-2d",
+      "duration": 49,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 48,
+          "text": "Brand configuration",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "AffiliateDisclosure",
+          "start": 0,
+          "end": 48,
+          "box": {
+            "x": 12,
+            "y": 31,
+            "w": 76,
+            "h": 13
+          }
+        },
+        {
+          "kind": "AIContentDisclosure",
+          "start": 0,
+          "end": 48,
+          "box": {
+            "x": 12,
+            "y": 47,
+            "w": 76,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "transition-1",
+      "engine": "polygon-2d",
+      "duration": 47,
+      "overlapIn": 10,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "cinematic-courtyard",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 46,
+          "text": "Fade",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "Fade",
+          "start": 0,
+          "end": 46,
+          "box": {
+            "x": 17,
+            "y": 29,
+            "w": 66,
+            "h": 40
+          }
+        }
+      ],
+      "transition": "Fade"
+    },
+    {
+      "id": "transition-2",
+      "engine": "polygon-2d",
+      "duration": 47,
+      "overlapIn": 10,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 46,
+          "text": "CrossDissolve",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "CrossDissolve",
+          "start": 0,
+          "end": 46,
+          "box": {
+            "x": 17,
+            "y": 29,
+            "w": 66,
+            "h": 40
+          }
+        }
+      ],
+      "transition": "CrossDissolve"
+    },
+    {
+      "id": "transition-3",
+      "engine": "polygon-2d",
+      "duration": 47,
+      "overlapIn": 10,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "cinematic-courtyard",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 46,
+          "text": "ZoomTransition",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "ZoomTransition",
+          "start": 0,
+          "end": 46,
+          "box": {
+            "x": 17,
+            "y": 29,
+            "w": 66,
+            "h": 40
+          }
+        }
+      ],
+      "transition": "ZoomTransition"
+    },
+    {
+      "id": "transition-4",
+      "engine": "polygon-2d",
+      "duration": 47,
+      "overlapIn": 10,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 46,
+          "text": "SlideTransition",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "SlideTransition",
+          "start": 0,
+          "end": 46,
+          "box": {
+            "x": 17,
+            "y": 29,
+            "w": 66,
+            "h": 40
+          }
+        }
+      ],
+      "transition": "SlideTransition"
+    }
+  ]
+}

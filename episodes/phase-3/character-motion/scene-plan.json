@@ -1,0 +1,604 @@
+{
+  "version": 1,
+  "id": "character-motion",
+  "brand": "marma360",
+  "viewport": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "scenes": [
+    {
+      "id": "walk-outdoors",
+      "engine": "polygon-2d",
+      "duration": 92,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "hillside-outdoors",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          },
+          {
+            "frame": 90,
+            "value": {
+              "x": -25,
+              "y": -34,
+              "zoom": 1.13,
+              "shot": "tracking",
+              "follow": "meena"
+            }
+          }
+        ],
+        "actors": [
+          {
+            "id": "meena",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 95,
+                  "y": 705
+                }
+              },
+              {
+                "frame": 12,
+                "value": {
+                  "x": 95,
+                  "y": 705
+                }
+              },
+              {
+                "frame": 78,
+                "value": {
+                  "x": 312,
+                  "y": 705
+                }
+              }
+            ],
+            "actions": [
+              {
+                "kind": "walk",
+                "start": 12,
+                "end": 78
+              }
+            ],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "neutral"
+              },
+              {
+                "frame": 56,
+                "value": "smile"
+              }
+            ]
+          }
+        ],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 91,
+          "text": "Walk · tracking",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "village-run",
+      "engine": "polygon-2d",
+      "duration": 84,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "village-street",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [
+          {
+            "id": "arul",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 92,
+                  "y": 705
+                }
+              },
+              {
+                "frame": 9,
+                "value": {
+                  "x": 92,
+                  "y": 705
+                }
+              },
+              {
+                "frame": 72,
+                "value": {
+                  "x": 403,
+                  "y": 705
+                }
+              }
+            ],
+            "actions": [
+              {
+                "kind": "run",
+                "start": 9,
+                "end": 72
+              }
+            ],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "concerned"
+              },
+              {
+                "frame": 50,
+                "value": "smile"
+              }
+            ]
+          }
+        ],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 83,
+          "text": "Run · village",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "archive-turn",
+      "engine": "polygon-2d",
+      "duration": 96,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "historical-archive",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 2,
+              "y": -15,
+              "zoom": 1.16,
+              "shot": "medium"
+            }
+          },
+          {
+            "frame": 94,
+            "value": {
+              "x": 9,
+              "y": -60,
+              "zoom": 1.5,
+              "shot": "close-up"
+            }
+          }
+        ],
+        "actors": [
+          {
+            "id": "arul",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 268,
+                  "y": 705
+                }
+              }
+            ],
+            "actions": [
+              {
+                "kind": "turn",
+                "start": 19,
+                "end": 46
+              },
+              {
+                "kind": "point",
+                "start": 52,
+                "end": 87
+              }
+            ],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "neutral"
+              },
+              {
+                "frame": 70,
+                "value": "surprised"
+              }
+            ]
+          }
+        ],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 95,
+          "text": "Turn · point",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "interior-sit-stand",
+      "engine": "polygon-2d",
+      "duration": 124,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "pottery-interior",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [
+          {
+            "id": "meena",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 265,
+                  "y": 705
+                }
+              }
+            ],
+            "actions": [
+              {
+                "kind": "sit",
+                "start": 16,
+                "end": 47
+              },
+              {
+                "kind": "stand",
+                "start": 74,
+                "end": 105
+              }
+            ],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "neutral"
+              },
+              {
+                "frame": 58,
+                "value": "smile"
+              }
+            ]
+          }
+        ],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 123,
+          "text": "Sit · stand",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "temple-wave",
+      "engine": "polygon-2d",
+      "duration": 88,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "temple-court",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          },
+          {
+            "frame": 87,
+            "value": {
+              "x": -34,
+              "y": -39,
+              "zoom": 1.24,
+              "shot": "medium"
+            }
+          }
+        ],
+        "actors": [
+          {
+            "id": "meena",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 210,
+                  "y": 705
+                }
+              }
+            ],
+            "actions": [
+              {
+                "kind": "wave",
+                "start": 19,
+                "end": 74
+              }
+            ],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "smile"
+              }
+            ]
+          },
+          {
+            "id": "arul",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 340,
+                  "y": 705
+                }
+              }
+            ],
+            "actions": [
+              {
+                "kind": "point",
+                "start": 32,
+                "end": 69
+              }
+            ],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "neutral"
+              }
+            ],
+            "facing": "left"
+          }
+        ],
+        "props": [],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 87,
+          "text": "Wave · two cast identities",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "product-mechanism",
+      "engine": "polygon-2d",
+      "duration": 75,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "product-stage",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": [
+          {
+            "asset": "mechanism-steps",
+            "anchor": "detail-study",
+            "start": 0,
+            "end": 68
+          }
+        ]
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 74,
+          "text": "Product stage · steps",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "cup-handoff",
+      "engine": "polygon-2d",
+      "duration": 158,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "cinematic-courtyard",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          },
+          {
+            "frame": 48,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          },
+          {
+            "frame": 145,
+            "value": {
+              "x": -53,
+              "y": -101,
+              "zoom": 1.62,
+              "shot": "close-up"
+            }
+          }
+        ],
+        "actors": [
+          {
+            "id": "meena",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 265,
+                  "y": 705
+                }
+              }
+            ],
+            "actions": [],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "neutral"
+              },
+              {
+                "frame": 85,
+                "value": "smile"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "pot",
+            "asset": "clay-pot",
+            "anchor": "courtyard-pot"
+          },
+          {
+            "id": "cup",
+            "asset": "steel-tumbler",
+            "anchor": "courtyard-cup"
+          }
+        ],
+        "interactions": [
+          {
+            "actor": "meena",
+            "prop": "cup",
+            "reach": 15,
+            "grip": 34,
+            "release": 120,
+            "retract": 143,
+            "carry": {
+              "x": 15,
+              "y": -14
+            },
+            "place": "courtyard-cup-back",
+            "drink": {
+              "start": 65,
+              "end": 99
+            }
+          }
+        ],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 157,
+          "text": "Reach · lift · sip · release",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        }
+      ]
+    }
+  ]
+}

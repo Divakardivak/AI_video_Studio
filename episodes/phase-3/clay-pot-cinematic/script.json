@@ -1,0 +1,35 @@
+{
+  "language": "ta",
+  "beats": [
+    {
+      "id": "courtyard-hook",
+      "tamil": "வெயில் கொளுத்துது. ஆனா இந்த மண் பானைக்குள்ள தண்ணீர் மட்டும் எப்படி இவ்வளவு குளிரா இருக்கு?",
+      "english": "It’s scorching outside. So why is the water in this clay pot so cool?",
+      "visual": "Warm courtyard, hard sunlight and layered shade. Meena walks up to a clay pot and lifts a steel tumbler. A close change in expression carries the question."
+    },
+    {
+      "id": "porous-wall",
+      "tamil": "பானையின் சுவரில் கண்ணுக்குத் தெரியாத சின்னச் சின்ன துளைகள் இருக்கு. கொஞ்சம் தண்ணீர் அவை வழியா வெளியே கசியுது.",
+      "english": "The pot wall has tiny pores you can’t see. A little water seeps through them.",
+      "visual": "Meena draws attention to the pot. Cut to an enlarged cross-section. Blue particles move through winding pores and collect at the outer surface."
+    },
+    {
+      "id": "evaporation",
+      "tamil": "வெளியே வந்த தண்ணீர் ஆவியாகும்போது, அதுக்குத் தேவையான வெப்பத்தைப் பானையிலிருந்தும் உள்ளே இருக்கிற தண்ணீரிலிருந்தும் எடுத்துக்குது. அதனால உள்ளே இருக்கிற தண்ணீர் குளிருது.",
+      "english": "When the water at the surface evaporates, it draws heat from the pot and the water inside. That cools the remaining water.",
+      "visual": "In the same cutaway, rising vapor trails and outward heat arrows appear separately. A qualitative temperature indicator drops as heat leaves."
+    },
+    {
+      "id": "dry-air",
+      "tamil": "வறண்ட காற்று வீசினா இது இன்னும் நல்லா வேலை செய்யும். காற்றுல ஈரம் அதிகம்னா, ஆவியாதல் மெதுவாகும்.",
+      "english": "It works better in dry, moving air. When the air is humid, evaporation slows.",
+      "visual": "Two animated comparison panels show identical porous walls. Dry airflow carries away more vapor. A humid panel shows slower evaporation. The comparison has no numerical temperature claim."
+    },
+    {
+      "id": "courtyard-payoff",
+      "tamil": "அடுத்த தடவை பானைத் தண்ணீர் குடிக்கும்போது ஞாபகம் வச்சுக்கோங்க. அந்தக் குளிர்ச்சிக்குக் காரணம் ஆவியாதல்!",
+      "english": "Next time you drink from a clay pot, remember that evaporation is what makes it cool.",
+      "visual": "Return to Meena and the same tumbler. She raises it, smiles, and lowers it into frame as the final takeaway appears."
+    }
+  ]
+}

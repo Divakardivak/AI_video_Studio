@@ -1,0 +1,24 @@
+{
+  "id": "courier",
+  "version": 1,
+  "wardrobe": "amber-weather-jacket",
+  "palette": {
+    "ink": "#172538",
+    "edge": "#224258",
+    "metal": "#9db6b6",
+    "light": "#e3e8cd",
+    "body": "#ef9560",
+    "shadow": "#b75c4d",
+    "accent": "#f9c986",
+    "screen": "#173548",
+    "eye": "#dbfff1"
+  },
+  "joints": {
+    "shoulder": { "x": 23, "y": -137 },
+    "armUpper": 43,
+    "armLower": 45,
+    "legUpper": 37,
+    "legLower": 38
+  },
+  "faces": ["neutral", "surprised", "concerned", "smile"]
+}

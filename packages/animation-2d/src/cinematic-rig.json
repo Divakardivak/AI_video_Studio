@@ -1,0 +1,24 @@
+{
+  "id": "cinematic-human",
+  "version": 1,
+  "wardrobe": "configurable",
+  "palette": {
+    "ink": "#302430",
+    "edge": "#34776c",
+    "metal": "#aa5d45",
+    "light": "#d38a61",
+    "body": "#a95543",
+    "shadow": "#633b43",
+    "accent": "#f2ca85",
+    "screen": "#1a242e",
+    "eye": "#362836"
+  },
+  "joints": {
+    "shoulder": { "x": 23, "y": -137 },
+    "armUpper": 46,
+    "armLower": 46,
+    "legUpper": 43,
+    "legLower": 42
+  },
+  "faces": ["neutral", "surprised", "concerned", "smile"]
+}

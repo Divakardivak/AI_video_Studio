@@ -1,0 +1,386 @@
+{
+  "language": "ta",
+  "method": "Whisper-small transcript-constrained cross-attention dynamic time warping on the recorded beats",
+  "model": "Xenova/whisper-small",
+  "wordBoundaryResolutionMs": 20,
+  "narrationSource": "Local Piper Tamil Rasa Male, Tinisoft, CC BY 4.0",
+  "voiceSha256": "cd12c8ef0c3b5d9d4026b168700aa51080ce3c127ca553f114f9a5aad0d06cbb",
+  "voiceDurationMs": 41040,
+  "words": [
+    {
+      "text": "ஒரு",
+      "startMs": 360,
+      "endMs": 580
+    },
+    {
+      "text": "குவளை",
+      "startMs": 580,
+      "endMs": 820
+    },
+    {
+      "text": "தண்ணீரில்",
+      "startMs": 820,
+      "endMs": 1380
+    },
+    {
+      "text": "பனிக்கட்டியைப்",
+      "startMs": 1380,
+      "endMs": 2060
+    },
+    {
+      "text": "போடுங்க.",
+      "startMs": 2060,
+      "endMs": 2420
+    },
+    {
+      "text": "அது",
+      "startMs": 2580,
+      "endMs": 2900
+    },
+    {
+      "text": "கீழே",
+      "startMs": 2900,
+      "endMs": 3260
+    },
+    {
+      "text": "போய்,",
+      "startMs": 3260,
+      "endMs": 3660
+    },
+    {
+      "text": "மறுபடியும்",
+      "startMs": 3660,
+      "endMs": 4120
+    },
+    {
+      "text": "மேலே",
+      "startMs": 4120,
+      "endMs": 4320
+    },
+    {
+      "text": "வந்து",
+      "startMs": 4320,
+      "endMs": 4520
+    },
+    {
+      "text": "மிதக்கும்.",
+      "startMs": 4520,
+      "endMs": 5180
+    },
+    {
+      "text": "ஏன்",
+      "startMs": 5180,
+      "endMs": 5380
+    },
+    {
+      "text": "தெரியுமா?",
+      "startMs": 5380,
+      "endMs": 5800
+    },
+    {
+      "text": "தண்ணீர்",
+      "startMs": 6767,
+      "endMs": 7667
+    },
+    {
+      "text": "உறையும்போது,",
+      "startMs": 7667,
+      "endMs": 8587
+    },
+    {
+      "text": "அதன்",
+      "startMs": 8747,
+      "endMs": 9047
+    },
+    {
+      "text": "மூலக்கூறுகள்",
+      "startMs": 9047,
+      "endMs": 9767
+    },
+    {
+      "text": "இடைவெளி",
+      "startMs": 9767,
+      "endMs": 10247
+    },
+    {
+      "text": "அதிகமுள்ள",
+      "startMs": 10247,
+      "endMs": 10887
+    },
+    {
+      "text": "ஓர்",
+      "startMs": 10887,
+      "endMs": 11307
+    },
+    {
+      "text": "அமைப்பில்",
+      "startMs": 11307,
+      "endMs": 11747
+    },
+    {
+      "text": "சேர்கின்றன.",
+      "startMs": 11747,
+      "endMs": 12207
+    },
+    {
+      "text": "அதனால்",
+      "startMs": 12467,
+      "endMs": 13247
+    },
+    {
+      "text": "அதே",
+      "startMs": 13247,
+      "endMs": 13487
+    },
+    {
+      "text": "நிறையுள்ள",
+      "startMs": 13487,
+      "endMs": 14007
+    },
+    {
+      "text": "பனி",
+      "startMs": 14007,
+      "endMs": 14367
+    },
+    {
+      "text": "அதிக",
+      "startMs": 14367,
+      "endMs": 14847
+    },
+    {
+      "text": "இடத்தைப்",
+      "startMs": 14847,
+      "endMs": 15267
+    },
+    {
+      "text": "பிடிக்கிறது.",
+      "startMs": 15267,
+      "endMs": 15811
+    },
+    {
+      "text": "ஒரே",
+      "startMs": 16833,
+      "endMs": 17153
+    },
+    {
+      "text": "அளவுள்ள",
+      "startMs": 17153,
+      "endMs": 17513
+    },
+    {
+      "text": "தண்ணீரையும்",
+      "startMs": 17513,
+      "endMs": 18113
+    },
+    {
+      "text": "பனியையும்",
+      "startMs": 18113,
+      "endMs": 18693
+    },
+    {
+      "text": "ஒப்பிட்டுப்",
+      "startMs": 18693,
+      "endMs": 19133
+    },
+    {
+      "text": "பாருங்க.",
+      "startMs": 19133,
+      "endMs": 19413
+    },
+    {
+      "text": "பனியின்",
+      "startMs": 19573,
+      "endMs": 20133
+    },
+    {
+      "text": "நிறை",
+      "startMs": 20133,
+      "endMs": 20313
+    },
+    {
+      "text": "குறைவாக",
+      "startMs": 20313,
+      "endMs": 20873
+    },
+    {
+      "text": "இருக்கும்.",
+      "startMs": 20873,
+      "endMs": 21473
+    },
+    {
+      "text": "அதாவது,",
+      "startMs": 21473,
+      "endMs": 22033
+    },
+    {
+      "text": "பனியின்",
+      "startMs": 22253,
+      "endMs": 22633
+    },
+    {
+      "text": "அடர்த்தி",
+      "startMs": 22633,
+      "endMs": 23073
+    },
+    {
+      "text": "தண்ணீரைவிடக்",
+      "startMs": 23073,
+      "endMs": 24053
+    },
+    {
+      "text": "குறைவு.",
+      "startMs": 24053,
+      "endMs": 24413
+    },
+    {
+      "text": "மிதக்கும்",
+      "startMs": 25433,
+      "endMs": 25993
+    },
+    {
+      "text": "பனி",
+      "startMs": 25993,
+      "endMs": 26213
+    },
+    {
+      "text": "கொஞ்சம்",
+      "startMs": 26213,
+      "endMs": 26733
+    },
+    {
+      "text": "தண்ணீரை",
+      "startMs": 26733,
+      "endMs": 27213
+    },
+    {
+      "text": "ஒதுக்குகிறது.",
+      "startMs": 27213,
+      "endMs": 27953
+    },
+    {
+      "text": "தண்ணீர்",
+      "startMs": 27953,
+      "endMs": 28533
+    },
+    {
+      "text": "கொடுக்கும்",
+      "startMs": 28533,
+      "endMs": 29093
+    },
+    {
+      "text": "மேல்நோக்கிய",
+      "startMs": 29093,
+      "endMs": 29693
+    },
+    {
+      "text": "விசை",
+      "startMs": 29693,
+      "endMs": 29993
+    },
+    {
+      "text": "பனியின்",
+      "startMs": 29993,
+      "endMs": 30533
+    },
+    {
+      "text": "எடையைச்",
+      "startMs": 30533,
+      "endMs": 30913
+    },
+    {
+      "text": "சமப்படுத்துகிறது.",
+      "startMs": 30913,
+      "endMs": 31753
+    },
+    {
+      "text": "அதனால்தான்",
+      "startMs": 31753,
+      "endMs": 32533
+    },
+    {
+      "text": "ஒரு",
+      "startMs": 32533,
+      "endMs": 32733
+    },
+    {
+      "text": "பகுதி",
+      "startMs": 32733,
+      "endMs": 32993
+    },
+    {
+      "text": "மேலே",
+      "startMs": 32993,
+      "endMs": 33313
+    },
+    {
+      "text": "தெரிகிறது.",
+      "startMs": 33313,
+      "endMs": 33909
+    },
+    {
+      "text": "அடுத்த",
+      "startMs": 34933,
+      "endMs": 35353
+    },
+    {
+      "text": "முறை",
+      "startMs": 35353,
+      "endMs": 35553
+    },
+    {
+      "text": "பனிக்கட்டி",
+      "startMs": 35553,
+      "endMs": 36153
+    },
+    {
+      "text": "மிதக்கிறதைப்",
+      "startMs": 36153,
+      "endMs": 36933
+    },
+    {
+      "text": "பார்த்தால்,",
+      "startMs": 36933,
+      "endMs": 37773
+    },
+    {
+      "text": "அதன்",
+      "startMs": 37773,
+      "endMs": 38033
+    },
+    {
+      "text": "உள்ளே",
+      "startMs": 38033,
+      "endMs": 38273
+    },
+    {
+      "text": "இருக்கும்",
+      "startMs": 38273,
+      "endMs": 38813
+    },
+    {
+      "text": "அந்தச்",
+      "startMs": 38813,
+      "endMs": 39153
+    },
+    {
+      "text": "சின்ன",
+      "startMs": 39153,
+      "endMs": 39353
+    },
+    {
+      "text": "இடைவெளிகளை",
+      "startMs": 39353,
+      "endMs": 39973
+    },
+    {
+      "text": "நினைவில்",
+      "startMs": 39973,
+      "endMs": 40413
+    },
+    {
+      "text": "வையுங்க.",
+      "startMs": 40413,
+      "endMs": 40833
+    }
+  ]
+}

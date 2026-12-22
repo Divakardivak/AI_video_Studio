@@ -1,0 +1,44 @@
+{
+  "logo": null,
+  "watermark": {
+    "position": "bottom-right"
+  },
+  "fonts": {
+    "title": "Georgia",
+    "sans": "Arial",
+    "tamil": "Noto Sans Tamil"
+  },
+  "defaultLanguage": "ta",
+  "voice": null,
+  "captionStyle": {
+    "position": "bottom",
+    "highlight": true
+  },
+  "transitionStyle": "cross-dissolve",
+  "intro": null,
+  "outro": null,
+  "ctaTemplates": [],
+  "promptTemplates": {},
+  "publishingAccounts": {},
+  "name": "Marma360",
+  "tagline": "Discover the Unknown.",
+  "colors": {
+    "primary": "#D6AC56",
+    "background": "#10151E",
+    "secondary": "#FFFFFF"
+  },
+  "musicMood": "mysterious",
+  "categories": [
+    "Tamil history",
+    "ancient civilizations",
+    "temples and temple architecture",
+    "Tamil culture and traditions",
+    "historical mysteries",
+    "science and engineering",
+    "archaeology",
+    "educational stories"
+  ],
+  "affiliateSettings": {
+    "disclosureRequired": true
+  }
+}

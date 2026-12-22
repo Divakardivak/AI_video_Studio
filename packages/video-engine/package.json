@@ -1,0 +1,20 @@
+{
+  "name": "@creatorflow/video-engine",
+  "private": true,
+  "type": "module",
+  "exports": "./src/composition.tsx",
+  "dependencies": {
+    "@creatorflow/animation-2d": "*",
+    "@creatorflow/shared": "*",
+    "@fontsource/noto-sans-tamil": "^5.2.0",
+    "@remotion/bundler": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/media": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "@remotion/transitions": "4.0.550",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.550",
+    "zod": "^4.0.0"
+  }
+}

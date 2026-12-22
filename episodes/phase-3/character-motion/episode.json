@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "artifactGroup": "phase-3",
+  "scenePlan": "scene-plan.json",
+  "castManifest": "cast.json",
+  "typography": {
+    "opening": "Character motion and sets",
+    "closing": ""
+  }
+}

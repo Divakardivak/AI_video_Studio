@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "characters": [
+    {
+      "id": "meena",
+      "rig": "courtyard-human",
+      "rigVersion": 1,
+      "assetHash": "0caa700523a8f95cf3ff65ad9fdffae71baabf08a8b7bddbc05302a93925df1f"
+    }
+  ]
+}

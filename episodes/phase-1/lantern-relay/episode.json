@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "artifactGroup": "phase-1",
+  "scenePlan": "scene-plan.json",
+  "castManifest": "cast.json",
+  "typography": { "opening": "Lantern Relay", "closing": "Signal restored" }
+}

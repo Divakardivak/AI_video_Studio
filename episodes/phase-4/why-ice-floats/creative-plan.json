@@ -1,0 +1,13 @@
+{
+  "episode": "why-ice-floats",
+  "brand": "marma360",
+  "topic": "Why does ice float?",
+  "cashCostInr": 0,
+  "budget": "Offline Tamil Piper voice, local Whisper alignment, original diagrams, and local render. No paid API.",
+  "cast": "Meena from the approved Phase 3 cinematic cast, unchanged.",
+  "creativeInputs": {
+    "RESEARCH.md": "13633991faa177d7ed7c13ed684677857ed9b23d97850699ed5108adb759f994",
+    "STORYBOARD.md": "5f54397aad5b7349930ffa565ec95c9bd0c19f663e5251a6ad21a12782581c59",
+    "script.json": "7ae2aaf789d86b11e167a54de2e87b38b3156b9743ba927c064671655ee977f0"
+  }
+}

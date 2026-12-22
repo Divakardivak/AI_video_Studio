@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "artifactGroup": "phase-3",
+  "scenePlan": "scene-plan.json",
+  "castManifest": "cast.json",
+  "typography": {
+    "opening": "மண் பானையின் ரகசியம்",
+    "closing": ""
+  },
+  "media": {
+    "language": "ta",
+    "captionMode": "ta",
+    "voice": "assets/narration-ta.wav",
+    "music": "assets/music.wav",
+    "effects": "assets/effects.wav",
+    "ambience": "assets/ambience.wav",
+    "alignment": "alignment.json",
+    "translations": "caption-translations.json",
+    "captionProfile": "cinematic",
+    "script": "script.json",
+    "transcript": "transcript.json"
+  }
+}

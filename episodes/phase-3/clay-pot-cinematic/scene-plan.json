@@ -1,0 +1,578 @@
+{
+  "version": 1,
+  "id": "clay-pot-cinematic",
+  "brand": "marma360",
+  "viewport": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "scenes": [
+    {
+      "id": "courtyard-hook",
+      "engine": "polygon-2d",
+      "duration": 112,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "cinematic-courtyard",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          },
+          {
+            "frame": 94,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          },
+          {
+            "frame": 111,
+            "value": {
+              "x": -12,
+              "y": -36,
+              "zoom": 1.13,
+              "shot": "medium"
+            }
+          }
+        ],
+        "actors": [
+          {
+            "id": "meena",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 113,
+                  "y": 705
+                }
+              },
+              {
+                "frame": 64,
+                "value": {
+                  "x": 265,
+                  "y": 705
+                }
+              }
+            ],
+            "actions": [
+              {
+                "kind": "walk",
+                "start": 2,
+                "end": 64
+              }
+            ],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "concerned"
+              },
+              {
+                "frame": 67,
+                "value": "surprised"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "pot",
+            "asset": "clay-pot",
+            "anchor": "courtyard-pot"
+          },
+          {
+            "id": "cup",
+            "asset": "steel-tumbler",
+            "anchor": "courtyard-cup"
+          }
+        ],
+        "interactions": [
+          {
+            "actor": "meena",
+            "prop": "cup",
+            "reach": 67,
+            "grip": 78,
+            "release": 99,
+            "retract": 110,
+            "carry": {
+              "x": 44,
+              "y": -12
+            },
+            "place": "courtyard-cup-back"
+          }
+        ],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 74,
+          "text": "மண் பானையின் ரகசியம்",
+          "box": {
+            "x": 8,
+            "y": 8,
+            "w": 80,
+            "h": 15
+          }
+        },
+        {
+          "kind": "LightLeak",
+          "start": 0,
+          "end": 111,
+          "amount": 0.38
+        },
+        {
+          "kind": "Vignette",
+          "start": 0,
+          "end": 111,
+          "amount": 0.27
+        }
+      ]
+    },
+    {
+      "id": "clay-detail",
+      "engine": "polygon-2d",
+      "duration": 36,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "cinematic-courtyard",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": -115,
+              "y": -116,
+              "zoom": 1.78,
+              "shot": "detail"
+            }
+          },
+          {
+            "frame": 35,
+            "value": {
+              "x": -120,
+              "y": -134,
+              "zoom": 1.86,
+              "shot": "detail"
+            }
+          }
+        ],
+        "actors": [
+          {
+            "id": "meena",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 265,
+                  "y": 705
+                }
+              }
+            ],
+            "actions": [],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "surprised"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "pot",
+            "asset": "clay-pot",
+            "anchor": "courtyard-pot"
+          },
+          {
+            "id": "cup",
+            "asset": "steel-tumbler",
+            "anchor": "courtyard-cup-back"
+          }
+        ],
+        "interactions": [],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "Highlight",
+          "start": 4,
+          "end": 35,
+          "box": {
+            "x": 54,
+            "y": 54,
+            "w": 25,
+            "h": 16
+          }
+        },
+        {
+          "kind": "Vignette",
+          "start": 0,
+          "end": 35,
+          "amount": 0.37
+        }
+      ]
+    },
+    {
+      "id": "porous-wall",
+      "engine": "polygon-2d",
+      "duration": 180,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": [
+          {
+            "asset": "pore-macro",
+            "anchor": "detail-study",
+            "start": 0,
+            "end": 163
+          }
+        ]
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 179,
+          "text": "நுண்துளைகள்",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "Vignette",
+          "start": 0,
+          "end": 179,
+          "amount": 0.28
+        }
+      ]
+    },
+    {
+      "id": "surface-evaporation",
+      "engine": "polygon-2d",
+      "duration": 135,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": [
+          {
+            "asset": "vapor-close",
+            "anchor": "detail-study",
+            "start": 0,
+            "end": 120
+          }
+        ]
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 134,
+          "text": "நீர் ஆவியாகிறது",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "Vignette",
+          "start": 0,
+          "end": 134,
+          "amount": 0.25
+        }
+      ]
+    },
+    {
+      "id": "heat-loss",
+      "engine": "polygon-2d",
+      "duration": 121,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": [
+          {
+            "asset": "temperature-plate",
+            "anchor": "detail-study",
+            "start": 0,
+            "end": 112
+          }
+        ]
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 120,
+          "text": "வெப்பம் வெளியேறுகிறது",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "Vignette",
+          "start": 0,
+          "end": 120,
+          "amount": 0.24
+        }
+      ]
+    },
+    {
+      "id": "dry-air",
+      "engine": "polygon-2d",
+      "duration": 179,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "shot": "wide"
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": [
+          {
+            "asset": "compare-air",
+            "anchor": "wall-study",
+            "start": 0,
+            "end": 161
+          }
+        ]
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 178,
+          "text": "காற்றின் ஈரம்",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "courtyard-payoff",
+      "engine": "polygon-2d",
+      "duration": 200,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "cinematic-courtyard",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": -8,
+              "y": -24,
+              "zoom": 1.12,
+              "shot": "medium"
+            }
+          },
+          {
+            "frame": 42,
+            "value": {
+              "x": -22,
+              "y": -58,
+              "zoom": 1.32,
+              "shot": "medium"
+            }
+          },
+          {
+            "frame": 112,
+            "value": {
+              "x": -67,
+              "y": -110,
+              "zoom": 1.7,
+              "shot": "close-up"
+            }
+          },
+          {
+            "frame": 199,
+            "value": {
+              "x": -8,
+              "y": -28,
+              "zoom": 1.12,
+              "shot": "medium"
+            }
+          }
+        ],
+        "actors": [
+          {
+            "id": "meena",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 265,
+                  "y": 705
+                }
+              },
+              {
+                "frame": 29,
+                "value": {
+                  "x": 275,
+                  "y": 705
+                }
+              }
+            ],
+            "actions": [
+              {
+                "kind": "point",
+                "start": 157,
+                "end": 192
+              }
+            ],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "neutral"
+              },
+              {
+                "frame": 76,
+                "value": "smile"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "pot",
+            "asset": "clay-pot",
+            "anchor": "courtyard-pot"
+          },
+          {
+            "id": "cup",
+            "asset": "steel-tumbler",
+            "anchor": "courtyard-cup-back"
+          }
+        ],
+        "interactions": [
+          {
+            "actor": "meena",
+            "prop": "cup",
+            "reach": 20,
+            "grip": 40,
+            "release": 128,
+            "retract": 151,
+            "carry": {
+              "x": 14,
+              "y": -14
+            },
+            "place": "courtyard-cup",
+            "drink": {
+              "start": 70,
+              "end": 104
+            }
+          }
+        ],
+        "diagrams": []
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 123,
+          "end": 199,
+          "text": "ஆவியாதல்",
+          "box": {
+            "x": 9,
+            "y": 8,
+            "w": 82,
+            "h": 13
+          }
+        },
+        {
+          "kind": "LightLeak",
+          "start": 0,
+          "end": 199,
+          "amount": 0.34
+        },
+        {
+          "kind": "Vignette",
+          "start": 0,
+          "end": 199,
+          "amount": 0.22
+        }
+      ]
+    }
+  ]
+}

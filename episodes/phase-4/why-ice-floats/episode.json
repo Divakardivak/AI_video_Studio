@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "artifactGroup": "phase-4",
+  "scenePlan": "scene-plan.json",
+  "castManifest": "cast.json",
+  "studio": { "title": "Why Does Ice Float?", "folder": "brand" },
+  "typography": { "opening": "", "closing": "" },
+  "media": {
+    "language": "ta",
+    "captionMode": "ta",
+    "captionProfile": "cinematic",
+    "narrationTailLimitMs": 5100,
+    "voice": "assets/narration-ta.wav",
+    "music": "assets/music.wav",
+    "effects": "assets/effects.wav",
+    "ambience": "assets/ambience.wav",
+    "alignment": "alignment.json",
+    "translations": "caption-translations.json",
+    "script": "script.json",
+    "transcript": "transcript.json"
+  },
+  "release": {
+    "creativePlan": "creative-plan.json",
+    "creativeApproval": "review/creative-approval.json",
+    "metadata": "publishing.json",
+    "credits": "ASSET_PROVENANCE.md"
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "episode": "why-ice-floats",
+  "requestedMinimumSeconds": 45,
+  "ownerDirection": "i need at lease 45 sec video now later as per content time will come",
+  "targetScene": "see-it-again",
+  "sceneStartFrame": 1048,
+  "previousFrames": 1301,
+  "revisedFrames": 1383,
+  "unchangedShotsDuringRuntimeEdit": [
+    {
+      "id": "drop-in-the-glass",
+      "sha256": "c5972962886bf5a4d8b50eb56be3da272e0900dd87af10c1072b7a10a467a2ee",
+      "unchanged": true
+    },
+    {
+      "id": "open-lattice",
+      "sha256": "2e410b80daa661772982e04952c279f820015aeefe46c09bbbc617cab30c1d58",
+      "unchanged": true
+    },
+    {
+      "id": "same-volume",
+      "sha256": "d983bdff274311dd1a9d695e33ddd17233e8fdaa3fee41ce548df9f9fbf9303c",
+      "unchanged": true
+    },
+    {
+      "id": "buoyancy-balance",
+      "sha256": "113255ed24889f0fb43b1e3d481d9670fc67d0e7d0bd96eaaadb6e81c35f7130",
+      "unchanged": true
+    }
+  ],
+  "beforeScene": {
+    "id": "see-it-again",
+    "label": "05 · See it again",
+    "duration": 253,
+    "engine": "polygon-2d",
+    "overlapIn": 0,
+    "background": "solid",
+    "payload": {
+      "version": 1,
+      "environment": "cinematic-courtyard",
+      "camera": [
+        {
+          "frame": 0,
+          "value": {
+            "x": -9,
+            "y": -23,
+            "zoom": 1.09
+          }
+        },
+        {
+          "frame": 175,
+          "value": {
+            "x": -22,
+            "y": -51,
+            "zoom": 1.23
+          }
+        }
+      ],
+      "actors": [
+        {
+          "id": "meena",
+          "path": [
+            {
+              "frame": 0,
+              "value": {
+                "x": 272,
+                "y": 685
+              }
+            },
+            {
+              "frame": 40,
+              "value": {
+                "x": 313,
+                "y": 685
+              }
+            }
+          ],
+          "expressions": [
+            {
+              "frame": 0,
+              "value": "neutral"
+            },
+            {
+              "frame": 73,
+              "value": "smile"
+            }
+          ],
+          "actions": [
+            {
+              "kind": "walk",
+              "start": 0,
+              "end": 40
+            },
+            {
+              "kind": "point",
+              "start": 107,
+              "end": 191
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "interactions": [],
+      "diagrams": [
+        {
+          "asset": "glass-floating",
+          "anchor": "glass-table",
+          "start": 0,
+          "end": 1
+        }
+      ]
+    },
+    "components": [
+      {
+        "kind": "LightLeak",
+        "start": 0,
+        "end": 252,
+        "amount": 0.4
+      },
+      {
+        "kind": "Vignette",
+        "start": 0,
+        "end": 252,
+        "amount": 0.24
+      }
+    ]
+  },
+  "revisedScene": {
+    "id": "see-it-again",
+    "label": "05 · See it again",
+    "duration": 335,
+    "engine": "polygon-2d",
+    "overlapIn": 0,
+    "background": "solid",
+    "payload": {
+      "version": 1,
+      "environment": "cinematic-courtyard",
+      "camera": [
+        {
+          "frame": 0,
+          "value": {
+            "x": -9,
+            "y": -23,
+            "zoom": 1.09
+          }
+        },
+        {
+          "frame": 175,
+          "value": {
+            "x": -22,
+            "y": -51,
+            "zoom": 1.23
+          }
+        },
+        {
+          "frame": 334,
+          "value": {
+            "x": -36,
+            "y": -64,
+            "zoom": 1.27
+          }
+        }
+      ],
+      "actors": [
+        {
+          "id": "meena",
+          "path": [
+            {
+              "frame": 0,
+              "value": {
+                "x": 272,
+                "y": 685
+              }
+            },
+            {
+              "frame": 40,
+              "value": {
+                "x": 313,
+                "y": 685
+              }
+            }
+          ],
+          "expressions": [
+            {
+              "frame": 0,
+              "value": "neutral"
+            },
+            {
+              "frame": 73,
+              "value": "smile"
+            }
+          ],
+          "actions": [
+            {
+              "kind": "walk",
+              "start": 0,
+              "end": 40
+            },
+            {
+              "kind": "point",
+              "start": 107,
+              "end": 191
+            },
+            {
+              "kind": "point",
+              "start": 248,
+              "end": 312
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "interactions": [],
+      "diagrams": [
+        {
+          "asset": "glass-floating",
+          "anchor": "glass-table",
+          "start": 0,
+          "end": 1
+        }
+      ]
+    },
+    "components": [
+      {
+        "kind": "LightLeak",
+        "start": 0,
+        "end": 334,
+        "amount": 0.4
+      },
+      {
+        "kind": "Vignette",
+        "start": 0,
+        "end": 334,
+        "amount": 0.24
+      }
+    ]
+  },
+  "narrationAndWordAlignmentReused": true,
+  "narrationSha256": "cd12c8ef0c3b5d9d4026b168700aa51080ce3c127ca553f114f9a5aad0d06cbb",
+  "alignmentSha256": "fd150c973c79c3825366ff4a611670aa125f01d5acec5603d963da4fe332e359",
+  "invalidatedReceipt": {
+    "episode": "why-ice-floats",
+    "previewSha256": "8aa0ca3663de31ee2f714617481080a380701f4e498488b60a2192277162283a",
+    "inputsSha256": "a0396a42d0d60686fc1cca61bdef55cbcb4bd4b17863bddff0d44a056d03c2c5"
+  },
+  "separatePolish": [
+    "Moved Meena left and glass right in the courtyard to retain visibility of her face and the ice release.",
+    "Adjusted the ice trajectory so its first free frame matches Meena’s release position."
+  ]
+}

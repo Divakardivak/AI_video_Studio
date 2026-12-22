@@ -1,0 +1,400 @@
+{
+  "version": 1,
+  "id": "why-ice-floats",
+  "brand": "marma360",
+  "viewport": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "scenes": [
+    {
+      "id": "drop-in-the-glass",
+      "label": "01 · Drop in the glass",
+      "duration": 203,
+      "engine": "polygon-2d",
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "cinematic-courtyard",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          },
+          {
+            "frame": 137,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          },
+          {
+            "frame": 202,
+            "value": {
+              "x": -16,
+              "y": -30,
+              "zoom": 1.15
+            }
+          }
+        ],
+        "actors": [
+          {
+            "id": "meena",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 183,
+                  "y": 685
+                }
+              },
+              {
+                "frame": 45,
+                "value": {
+                  "x": 288,
+                  "y": 685
+                }
+              }
+            ],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "neutral"
+              },
+              {
+                "frame": 83,
+                "value": "surprised"
+              },
+              {
+                "frame": 145,
+                "value": "smile"
+              }
+            ],
+            "actions": [
+              {
+                "kind": "walk",
+                "start": 1,
+                "end": 45
+              },
+              {
+                "kind": "point",
+                "start": 130,
+                "end": 186
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "cube",
+            "asset": "faceted-ice",
+            "anchor": "ice-on-table",
+            "visibleUntil": 78
+          }
+        ],
+        "interactions": [
+          {
+            "actor": "meena",
+            "prop": "cube",
+            "reach": 46,
+            "grip": 56,
+            "release": 78,
+            "retract": 96,
+            "carry": {
+              "x": 38,
+              "y": -39
+            },
+            "place": "ice-over-glass"
+          }
+        ],
+        "diagrams": [
+          {
+            "asset": "glass-empty",
+            "anchor": "glass-table",
+            "start": 0,
+            "end": 1,
+            "visibleUntil": 78
+          },
+          {
+            "asset": "glass-float",
+            "anchor": "glass-table",
+            "start": 79,
+            "end": 132
+          }
+        ]
+      },
+      "components": [
+        {
+          "kind": "CinematicTitle",
+          "start": 0,
+          "end": 140,
+          "text": "பனிக்கட்டி ஏன் மிதக்கிறது?",
+          "box": {
+            "x": 8,
+            "y": 8,
+            "w": 84,
+            "h": 14
+          }
+        },
+        {
+          "kind": "LightLeak",
+          "start": 0,
+          "end": 202,
+          "amount": 0.34
+        },
+        {
+          "kind": "Vignette",
+          "start": 0,
+          "end": 202,
+          "amount": 0.24
+        }
+      ]
+    },
+    {
+      "id": "open-lattice",
+      "label": "02 · The open lattice",
+      "duration": 302,
+      "engine": "polygon-2d",
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": [
+          {
+            "asset": "molecular-comparison",
+            "anchor": "detail-study",
+            "start": 0,
+            "end": 176
+          }
+        ]
+      },
+      "components": [
+        {
+          "kind": "Vignette",
+          "start": 0,
+          "end": 301,
+          "amount": 0.24
+        }
+      ]
+    },
+    {
+      "id": "same-volume",
+      "label": "03 · Same volume, less mass",
+      "duration": 258,
+      "engine": "polygon-2d",
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": [
+          {
+            "asset": "density-balance",
+            "anchor": "detail-study",
+            "start": 0,
+            "end": 126
+          }
+        ]
+      },
+      "components": [
+        {
+          "kind": "Vignette",
+          "start": 0,
+          "end": 257,
+          "amount": 0.24
+        }
+      ]
+    },
+    {
+      "id": "buoyancy-balance",
+      "label": "04 · Two forces balance",
+      "duration": 285,
+      "engine": "polygon-2d",
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          }
+        ],
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": [
+          {
+            "asset": "buoyancy-glass",
+            "anchor": "wall-study",
+            "start": 0,
+            "end": 1
+          },
+          {
+            "asset": "buoyancy-forces",
+            "anchor": "wall-study",
+            "start": 109,
+            "end": 159
+          }
+        ]
+      },
+      "components": [
+        {
+          "kind": "Vignette",
+          "start": 0,
+          "end": 284,
+          "amount": 0.24
+        }
+      ]
+    },
+    {
+      "id": "see-it-again",
+      "label": "05 · See it again",
+      "duration": 335,
+      "engine": "polygon-2d",
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "cinematic-courtyard",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": -9,
+              "y": -23,
+              "zoom": 1.09
+            }
+          },
+          {
+            "frame": 175,
+            "value": {
+              "x": -22,
+              "y": -51,
+              "zoom": 1.23
+            }
+          },
+          {
+            "frame": 334,
+            "value": {
+              "x": -36,
+              "y": -64,
+              "zoom": 1.27
+            }
+          }
+        ],
+        "actors": [
+          {
+            "id": "meena",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 260,
+                  "y": 685
+                }
+              },
+              {
+                "frame": 40,
+                "value": {
+                  "x": 285,
+                  "y": 685
+                }
+              }
+            ],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "neutral"
+              },
+              {
+                "frame": 73,
+                "value": "smile"
+              }
+            ],
+            "actions": [
+              {
+                "kind": "walk",
+                "start": 0,
+                "end": 40
+              },
+              {
+                "kind": "point",
+                "start": 107,
+                "end": 191
+              },
+              {
+                "kind": "point",
+                "start": 248,
+                "end": 312
+              }
+            ]
+          }
+        ],
+        "props": [],
+        "interactions": [],
+        "diagrams": [
+          {
+            "asset": "glass-floating",
+            "anchor": "glass-table",
+            "start": 0,
+            "end": 1
+          }
+        ]
+      },
+      "components": [
+        {
+          "kind": "LightLeak",
+          "start": 0,
+          "end": 334,
+          "amount": 0.4
+        },
+        {
+          "kind": "Vignette",
+          "start": 0,
+          "end": 334,
+          "amount": 0.24
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "language": "ta",
+  "method": "Whisper-small transcript-constrained cross-attention dynamic time warping on the source waveform",
+  "model": "Xenova/whisper-small",
+  "wordBoundaryResolutionMs": 20,
+  "narrationSource": "Local Piper Tamil Rasa Male, Tinisoft, CC BY 4.0",
+  "voiceSha256": "e2b0cfbb5986fce174f7b96bc7ee74acf55f77fe8a23e60706281eafa8f24f19",
+  "voiceDurationMs": 31041,
+  "words": [
+    {
+      "text": "வெயில்",
+      "startMs": 200,
+      "endMs": 640
+    },
+    {
+      "text": "கொளுத்துது.",
+      "startMs": 640,
+      "endMs": 1140
+    },
+    {
+      "text": "ஆனா",
+      "startMs": 1140,
+      "endMs": 1480
+    },
+    {
+      "text": "இந்த",
+      "startMs": 1480,
+      "endMs": 1860
+    },
+    {
+      "text": "மண்",
+      "startMs": 1860,
+      "endMs": 2080
+    },
+    {
+      "text": "பானைக்குள்ள",
+      "startMs": 2080,
+      "endMs": 2560
+    },
+    {
+      "text": "தண்ணீர்",
+      "startMs": 2560,
+      "endMs": 2980
+    },
+    {
+      "text": "மட்டும்",
+      "startMs": 2980,
+      "endMs": 3340
+    },
+    {
+      "text": "எப்படி",
+      "startMs": 3340,
+      "endMs": 3540
+    },
+    {
+      "text": "இவ்வளவு",
+      "startMs": 3540,
+      "endMs": 3880
+    },
+    {
+      "text": "குளிரா",
+      "startMs": 3880,
+      "endMs": 4200
+    },
+    {
+      "text": "இருக்கு?",
+      "startMs": 4200,
+      "endMs": 4600
+    },
+    {
+      "text": "பானையின்",
+      "startMs": 4933,
+      "endMs": 5453
+    },
+    {
+      "text": "சுவரில்",
+      "startMs": 5453,
+      "endMs": 5953
+    },
+    {
+      "text": "கண்ணுக்குத்",
+      "startMs": 5953,
+      "endMs": 6373
+    },
+    {
+      "text": "தெரியாத",
+      "startMs": 6373,
+      "endMs": 6733
+    },
+    {
+      "text": "சின்னச்",
+      "startMs": 6733,
+      "endMs": 7153
+    },
+    {
+      "text": "சின்ன",
+      "startMs": 7153,
+      "endMs": 7313
+    },
+    {
+      "text": "துளைகள்",
+      "startMs": 7313,
+      "endMs": 7753
+    },
+    {
+      "text": "இருக்கு.",
+      "startMs": 7753,
+      "endMs": 8133
+    },
+    {
+      "text": "கொஞ்சம்",
+      "startMs": 8133,
+      "endMs": 8653
+    },
+    {
+      "text": "தண்ணீர்",
+      "startMs": 8653,
+      "endMs": 9033
+    },
+    {
+      "text": "அவை",
+      "startMs": 9033,
+      "endMs": 9153
+    },
+    {
+      "text": "வழியா",
+      "startMs": 9153,
+      "endMs": 9533
+    },
+    {
+      "text": "வெளியே",
+      "startMs": 9533,
+      "endMs": 10013
+    },
+    {
+      "text": "கசியுது.",
+      "startMs": 10013,
+      "endMs": 10653
+    },
+    {
+      "text": "வெளியே",
+      "startMs": 10933,
+      "endMs": 11393
+    },
+    {
+      "text": "வந்த",
+      "startMs": 11393,
+      "endMs": 11593
+    },
+    {
+      "text": "தண்ணீர்",
+      "startMs": 11593,
+      "endMs": 12053
+    },
+    {
+      "text": "ஆவியாகும்போது,",
+      "startMs": 12053,
+      "endMs": 13153
+    },
+    {
+      "text": "அதுக்குத்",
+      "startMs": 13513,
+      "endMs": 13913
+    },
+    {
+      "text": "தேவையான",
+      "startMs": 13913,
+      "endMs": 14293
+    },
+    {
+      "text": "வெப்பத்தைப்",
+      "startMs": 14293,
+      "endMs": 14793
+    },
+    {
+      "text": "பானையிலிருந்தும்",
+      "startMs": 14793,
+      "endMs": 15533
+    },
+    {
+      "text": "உள்ளே",
+      "startMs": 15533,
+      "endMs": 15773
+    },
+    {
+      "text": "இருக்கிற",
+      "startMs": 15773,
+      "endMs": 16013
+    },
+    {
+      "text": "தண்ணீரிலிருந்தும்",
+      "startMs": 16013,
+      "endMs": 16853
+    },
+    {
+      "text": "எடுத்துக்குது.",
+      "startMs": 16853,
+      "endMs": 17393
+    },
+    {
+      "text": "அதனால",
+      "startMs": 17393,
+      "endMs": 17793
+    },
+    {
+      "text": "உள்ளே",
+      "startMs": 17793,
+      "endMs": 18073
+    },
+    {
+      "text": "இருக்கிற",
+      "startMs": 18073,
+      "endMs": 18333
+    },
+    {
+      "text": "தண்ணீர்",
+      "startMs": 18333,
+      "endMs": 18753
+    },
+    {
+      "text": "குளிருது.",
+      "startMs": 18753,
+      "endMs": 19234
+    },
+    {
+      "text": "வறண்ட",
+      "startMs": 19467,
+      "endMs": 19867
+    },
+    {
+      "text": "காற்று",
+      "startMs": 19867,
+      "endMs": 20247
+    },
+    {
+      "text": "வீசினா",
+      "startMs": 20247,
+      "endMs": 20667
+    },
+    {
+      "text": "இது",
+      "startMs": 20667,
+      "endMs": 21227
+    },
+    {
+      "text": "இன்னும்",
+      "startMs": 21227,
+      "endMs": 21507
+    },
+    {
+      "text": "நல்லா",
+      "startMs": 21507,
+      "endMs": 21767
+    },
+    {
+      "text": "வேலை",
+      "startMs": 21767,
+      "endMs": 22027
+    },
+    {
+      "text": "செய்யும்.",
+      "startMs": 22027,
+      "endMs": 22447
+    },
+    {
+      "text": "காற்றுல",
+      "startMs": 22447,
+      "endMs": 22887
+    },
+    {
+      "text": "ஈரம்",
+      "startMs": 22887,
+      "endMs": 23227
+    },
+    {
+      "text": "அதிகம்னா,",
+      "startMs": 23227,
+      "endMs": 23827
+    },
+    {
+      "text": "ஆவியாதல்",
+      "startMs": 23827,
+      "endMs": 24507
+    },
+    {
+      "text": "மெதுவாகும்.",
+      "startMs": 24507,
+      "endMs": 25202
+    },
+    {
+      "text": "அடுத்த",
+      "startMs": 25513,
+      "endMs": 26033
+    },
+    {
+      "text": "தடவை",
+      "startMs": 26033,
+      "endMs": 26333
+    },
+    {
+      "text": "பானைத்",
+      "startMs": 26333,
+      "endMs": 26873
+    },
+    {
+      "text": "தண்ணீர்",
+      "startMs": 26873,
+      "endMs": 27113
+    },
+    {
+      "text": "குடிக்கும்போது",
+      "startMs": 27113,
+      "endMs": 27833
+    },
+    {
+      "text": "ஞாபகம்",
+      "startMs": 27833,
+      "endMs": 28493
+    },
+    {
+      "text": "வச்சுக்கோங்க.",
+      "startMs": 28493,
+      "endMs": 28993
+    },
+    {
+      "text": "அந்தக்",
+      "startMs": 29113,
+      "endMs": 29493
+    },
+    {
+      "text": "குளிர்ச்சிக்குக்",
+      "startMs": 29493,
+      "endMs": 30013
+    },
+    {
+      "text": "காரணம்",
+      "startMs": 30013,
+      "endMs": 30393
+    },
+    {
+      "text": "ஆவியாதல்!",
+      "startMs": 30393,
+      "endMs": 30913
+    }
+  ]
+}

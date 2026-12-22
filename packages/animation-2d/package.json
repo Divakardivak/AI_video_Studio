@@ -1,0 +1,11 @@
+{
+  "name": "@creatorflow/animation-2d",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.tsx",
+  "dependencies": {
+    "@creatorflow/shared": "*",
+    "react": "^19.0.0",
+    "zod": "^4.0.0"
+  }
+}

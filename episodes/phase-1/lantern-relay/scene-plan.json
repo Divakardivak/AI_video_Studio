@@ -1,0 +1,247 @@
+{
+  "version": 1,
+  "id": "lantern-relay",
+  "brand": "marma360",
+  "viewport": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "scenes": [
+    {
+      "id": "restore-the-beacon",
+      "engine": "polygon-2d",
+      "duration": 232,
+      "overlapIn": 0,
+      "background": "gradient",
+      "overlay": "opening",
+      "payload": {
+        "version": 1,
+        "environment": "relay-ridge",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          },
+          {
+            "frame": 148,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          },
+          {
+            "frame": 182,
+            "value": {
+              "x": 72,
+              "y": -12,
+              "zoom": 1.08,
+              "follow": "milo"
+            }
+          },
+          {
+            "frame": 215,
+            "value": {
+              "x": -14,
+              "y": -12,
+              "zoom": 1.08
+            }
+          }
+        ],
+        "actors": [
+          {
+            "id": "milo",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 100,
+                  "y": 715
+                }
+              },
+              {
+                "frame": 18,
+                "value": {
+                  "x": 100,
+                  "y": 715
+                }
+              },
+              {
+                "frame": 95,
+                "value": {
+                  "x": 268,
+                  "y": 715
+                }
+              },
+              {
+                "frame": 144,
+                "value": {
+                  "x": 268,
+                  "y": 715
+                }
+              },
+              {
+                "frame": 180,
+                "value": {
+                  "x": 357,
+                  "y": 715
+                }
+              }
+            ],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "neutral"
+              },
+              {
+                "frame": 96,
+                "value": "surprised"
+              },
+              {
+                "frame": 143,
+                "value": "concerned"
+              },
+              {
+                "frame": 203,
+                "value": "smile"
+              }
+            ],
+            "actions": [
+              {
+                "kind": "walk",
+                "start": 18,
+                "end": 95
+              },
+              {
+                "kind": "run",
+                "start": 144,
+                "end": 180
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "lens",
+            "asset": "prism",
+            "anchor": "supply"
+          }
+        ],
+        "interactions": [
+          {
+            "actor": "milo",
+            "prop": "lens",
+            "reach": 105,
+            "grip": 123,
+            "release": 203,
+            "retract": 218,
+            "carry": {
+              "x": 47,
+              "y": 8
+            },
+            "place": "beacon"
+          }
+        ],
+        "diagrams": [
+          {
+            "asset": "relay-signal",
+            "anchor": "signal",
+            "start": 203,
+            "end": 222
+          }
+        ]
+      }
+    },
+    {
+      "id": "signal-restored",
+      "engine": "polygon-2d",
+      "duration": 76,
+      "overlapIn": 8,
+      "background": "gradient",
+      "overlay": "closing",
+      "payload": {
+        "version": 1,
+        "environment": "relay-ridge",
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": -14,
+              "y": -12,
+              "zoom": 1.08
+            }
+          },
+          {
+            "frame": 15,
+            "value": {
+              "x": -14,
+              "y": -12,
+              "zoom": 1.08
+            }
+          },
+          {
+            "frame": 62,
+            "value": {
+              "x": -4,
+              "y": -12,
+              "zoom": 1.03
+            }
+          }
+        ],
+        "actors": [
+          {
+            "id": "milo",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 357,
+                  "y": 715
+                }
+              }
+            ],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "smile"
+              }
+            ],
+            "actions": [
+              {
+                "kind": "wave",
+                "start": 10,
+                "end": 39
+              },
+              {
+                "kind": "point",
+                "start": 46,
+                "end": 73
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "lens",
+            "asset": "prism",
+            "anchor": "beacon"
+          }
+        ],
+        "interactions": [],
+        "diagrams": [
+          {
+            "asset": "relay-signal",
+            "anchor": "signal",
+            "start": 0,
+            "end": 1
+          }
+        ]
+      }
+    }
+  ]
+}

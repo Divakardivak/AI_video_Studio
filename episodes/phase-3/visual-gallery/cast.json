@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "characters": [
+    {
+      "id": "meena",
+      "rig": "cinematic-human",
+      "rigVersion": 1,
+      "assetHash": "edda49efa4310e14e48d883287414d6c630994d8d34d2b5e3363735687cafb84",
+      "appearance": {
+        "build": "slender",
+        "face": "oval",
+        "hair": "bun",
+        "skin": "#ce895f",
+        "hairColor": "#27262c",
+        "top": "#37796f",
+        "lower": "#b7614c",
+        "clothing": "drape",
+        "accessory": "studs",
+        "height": 1
+      }
+    },
+    {
+      "id": "arul",
+      "rig": "cinematic-human",
+      "rigVersion": 1,
+      "assetHash": "edda49efa4310e14e48d883287414d6c630994d8d34d2b5e3363735687cafb84",
+      "appearance": {
+        "build": "broad",
+        "face": "angular",
+        "hair": "crop",
+        "skin": "#ae6f52",
+        "hairColor": "#2b2733",
+        "top": "#4a6382",
+        "lower": "#aa774b",
+        "clothing": "workwear",
+        "accessory": "glasses",
+        "height": 1.05
+      }
+    }
+  ]
+}

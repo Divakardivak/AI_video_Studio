@@ -1,0 +1,12 @@
+{
+  "episode": "why-ice-floats",
+  "previewSha256": "fcec50667c0a49845945db80d2a184c53b655d0e12e55b93c870502edf6c1ee9",
+  "inputsSha256": "4b4e00f895e8ad435cc73d5f554ded352ca9cf6dfc87d3e76e0a75b70a436b3d",
+  "decision": "approved",
+  "ownerDecision": "Approve the preview and Tamil narration for final export",
+  "narration": {
+    "decision": "approved",
+    "voiceSha256": "cd12c8ef0c3b5d9d4026b168700aa51080ce3c127ca553f114f9a5aad0d06cbb"
+  },
+  "recordedAt": "2026-12-21T11:29:04.519Z"
+}

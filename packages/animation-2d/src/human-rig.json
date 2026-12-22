@@ -1,0 +1,24 @@
+{
+  "id": "courtyard-human",
+  "version": 1,
+  "wardrobe": "teal-rust-cotton",
+  "palette": {
+    "ink": "#2a232b",
+    "edge": "#2d6e62",
+    "metal": "#9a543e",
+    "light": "#cc865d",
+    "body": "#bd6047",
+    "shadow": "#8f423b",
+    "accent": "#edb872",
+    "screen": "#312831",
+    "eye": "#281e28"
+  },
+  "joints": {
+    "shoulder": { "x": 23, "y": -137 },
+    "armUpper": 43,
+    "armLower": 45,
+    "legUpper": 37,
+    "legLower": 38
+  },
+  "faces": ["neutral", "surprised", "concerned", "smile"]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "characters": [
+    {
+      "id": "milo",
+      "rig": "courier",
+      "rigVersion": 1,
+      "assetHash": "9705cdace8a496019cd9006b3061d0587ff278ba3dae04d60915d6dc9f62ba2f"
+    }
+  ]
+}

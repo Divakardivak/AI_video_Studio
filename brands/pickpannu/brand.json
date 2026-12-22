@@ -1,0 +1,47 @@
+{
+  "logo": null,
+  "watermark": {
+    "position": "bottom-right"
+  },
+  "fonts": {
+    "title": "Georgia",
+    "sans": "Arial",
+    "tamil": "Noto Sans Tamil"
+  },
+  "defaultLanguage": "ta",
+  "voice": null,
+  "captionStyle": {
+    "position": "bottom",
+    "highlight": true
+  },
+  "transitionStyle": "cross-dissolve",
+  "intro": null,
+  "outro": null,
+  "ctaTemplates": [],
+  "promptTemplates": {},
+  "publishingAccounts": {},
+  "name": "PickPannu",
+  "tagline": "Smart Finds. Smart Life.",
+  "colors": {
+    "primary": "#B9FA60",
+    "background": "#102820",
+    "secondary": "#FFFFFF"
+  },
+  "musicMood": "product",
+  "categories": [
+    "gadgets",
+    "product discovery",
+    "affiliate products",
+    "office",
+    "developer",
+    "mobile",
+    "bike",
+    "gym",
+    "travel",
+    "home accessories",
+    "budget comparisons"
+  ],
+  "affiliateSettings": {
+    "disclosureRequired": true
+  }
+}

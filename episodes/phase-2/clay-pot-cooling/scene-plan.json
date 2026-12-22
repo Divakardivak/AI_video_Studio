@@ -1,0 +1,347 @@
+{
+  "version": 1,
+  "id": "clay-pot-cooling",
+  "brand": "marma360",
+  "viewport": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "scenes": [
+    {
+      "id": "courtyard-hook",
+      "engine": "polygon-2d",
+      "duration": 148,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "pottery-courtyard",
+        "actors": [
+          {
+            "id": "meena",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 103,
+                  "y": 706
+                }
+              },
+              {
+                "frame": 18,
+                "value": {
+                  "x": 103,
+                  "y": 706
+                }
+              },
+              {
+                "frame": 67,
+                "value": {
+                  "x": 265,
+                  "y": 706
+                }
+              }
+            ],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "neutral"
+              },
+              {
+                "frame": 85,
+                "value": "surprised"
+              },
+              {
+                "frame": 126,
+                "value": "smile"
+              }
+            ],
+            "actions": [
+              {
+                "kind": "walk",
+                "start": 18,
+                "end": 67
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "pot",
+            "asset": "clay-pot",
+            "anchor": "courtyard-pot"
+          },
+          {
+            "id": "cup",
+            "asset": "steel-tumbler",
+            "anchor": "courtyard-cup"
+          }
+        ],
+        "interactions": [
+          {
+            "actor": "meena",
+            "prop": "cup",
+            "reach": 68,
+            "grip": 80,
+            "release": 118,
+            "retract": 134,
+            "carry": {
+              "x": 54,
+              "y": -11
+            },
+            "place": "courtyard-cup-back"
+          }
+        ],
+        "diagrams": [],
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          },
+          {
+            "frame": 98,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          },
+          {
+            "frame": 133,
+            "value": {
+              "x": -8,
+              "y": -12,
+              "zoom": 1.06
+            }
+          }
+        ]
+      },
+      "overlay": "opening"
+    },
+    {
+      "id": "porous-wall",
+      "engine": "polygon-2d",
+      "duration": 180,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": [
+          {
+            "asset": "pore-flow",
+            "anchor": "wall-study",
+            "start": 9,
+            "end": 152
+          }
+        ],
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "evaporation",
+      "engine": "polygon-2d",
+      "duration": 256,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": [
+          {
+            "asset": "heat-transfer",
+            "anchor": "wall-study",
+            "start": 0,
+            "end": 238
+          }
+        ],
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "dry-air",
+      "engine": "polygon-2d",
+      "duration": 179,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "study-room",
+        "actors": [],
+        "props": [],
+        "interactions": [],
+        "diagrams": [
+          {
+            "asset": "dry-humid",
+            "anchor": "wall-study",
+            "start": 3,
+            "end": 167
+          }
+        ],
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "courtyard-payoff",
+      "engine": "polygon-2d",
+      "duration": 200,
+      "overlapIn": 0,
+      "background": "solid",
+      "payload": {
+        "version": 1,
+        "environment": "pottery-courtyard",
+        "actors": [
+          {
+            "id": "meena",
+            "path": [
+              {
+                "frame": 0,
+                "value": {
+                  "x": 255,
+                  "y": 706
+                }
+              },
+              {
+                "frame": 14,
+                "value": {
+                  "x": 255,
+                  "y": 706
+                }
+              },
+              {
+                "frame": 34,
+                "value": {
+                  "x": 266,
+                  "y": 706
+                }
+              }
+            ],
+            "expressions": [
+              {
+                "frame": 0,
+                "value": "neutral"
+              },
+              {
+                "frame": 85,
+                "value": "smile"
+              }
+            ],
+            "actions": [
+              {
+                "kind": "walk",
+                "start": 14,
+                "end": 34
+              },
+              {
+                "kind": "point",
+                "start": 151,
+                "end": 186
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "pot",
+            "asset": "clay-pot",
+            "anchor": "courtyard-pot"
+          },
+          {
+            "id": "cup",
+            "asset": "steel-tumbler",
+            "anchor": "courtyard-cup-back"
+          }
+        ],
+        "interactions": [
+          {
+            "actor": "meena",
+            "prop": "cup",
+            "reach": 35,
+            "grip": 50,
+            "release": 126,
+            "retract": 142,
+            "carry": {
+              "x": 13,
+              "y": -37
+            },
+            "place": "courtyard-cup"
+          }
+        ],
+        "diagrams": [],
+        "camera": [
+          {
+            "frame": 0,
+            "value": {
+              "x": -8,
+              "y": -12,
+              "zoom": 1.06
+            }
+          },
+          {
+            "frame": 48,
+            "value": {
+              "x": -8,
+              "y": -12,
+              "zoom": 1.06
+            }
+          },
+          {
+            "frame": 96,
+            "value": {
+              "x": -12,
+              "y": -20,
+              "zoom": 1.12
+            }
+          },
+          {
+            "frame": 188,
+            "value": {
+              "x": -4,
+              "y": -14,
+              "zoom": 1.08
+            }
+          }
+        ]
+      },
+      "overlay": "closing"
+    }
+  ]
+}
