@@ -1,0 +1,36 @@
+{
+  "name": "creatorflow-ai",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "tsc --noEmit",
+    "lint": "eslint packages scripts tests",
+    "test": "vitest run",
+    "render": "node scripts/render.mjs",
+    "verify:render": "node scripts/verify-render.mjs",
+    "studio": "node scripts/studio.mjs",
+    "studio:prepare": "node scripts/studio.mjs --prepare",
+    "episode:locate": "node scripts/episode-locate.mjs",
+    "export": "node scripts/export.mjs",
+    "verify:episode": "node scripts/verify-episode.mjs",
+    "format": "prettier --write packages scripts tests episodes/**/*.json brands package.json tsconfig.json eslint.config.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^10.0.0",
+    "prettier": "^3.6.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.57.0",
+    "vitest": "^4.0.0"
+  }
+}

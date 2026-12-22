@@ -1,0 +1,7 @@
+node_modules/
+.studio/
+artifacts/
+dist/
+.env
+.DS_Store
+.voice-check.aiff
