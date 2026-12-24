@@ -1,0 +1,65 @@
+[
+  {
+    "index": 1,
+    "text": "செல்லக்குட்டி, அம்மா உனக்கு ஒரு அழகான கதை சொல்லட்டுமா?",
+    "voice": "Jessica (cgSgspJ2msm6clMCkdW9)",
+    "model": "eleven_v3",
+    "audio": "C:\\project\\AI_video_Studio\\kid baa baa black sheep\\output\\voice_elevenlabs\\line_1.mp3"
+  },
+  {
+    "index": 2,
+    "text": "ஒரு அழகான கிராமத்துல பென்னின்னு ஒரு குட்டி கருப்பு ஆட்டுக்குட்டி இருந்துச்சாம்.",
+    "voice": "Jessica (cgSgspJ2msm6clMCkdW9)",
+    "model": "eleven_v3",
+    "audio": "C:\\project\\AI_video_Studio\\kid baa baa black sheep\\output\\voice_elevenlabs\\line_2.mp3"
+  },
+  {
+    "index": 3,
+    "text": "ஒரு நாள் ஒரு சின்னப் பையன் வந்து, “பென்னி, உன்கிட்ட கம்பளி இருக்கா?”ன்னு கேட்டான்.",
+    "voice": "Jessica (cgSgspJ2msm6clMCkdW9)",
+    "model": "eleven_v3",
+    "audio": "C:\\project\\AI_video_Studio\\kid baa baa black sheep\\output\\voice_elevenlabs\\line_3.mp3"
+  },
+  {
+    "index": 4,
+    "text": "அதுக்கு பென்னி சந்தோஷமா, “இருக்கே! இதோ பாரு… ஒண்ணு, ரெண்டு, மூணு!”ன்னு சொல்லுச்சாம்.",
+    "voice": "Jessica (cgSgspJ2msm6clMCkdW9)",
+    "model": "eleven_v3",
+    "audio": "C:\\project\\AI_video_Studio\\kid baa baa black sheep\\output\\voice_elevenlabs\\line_4.mp3"
+  },
+  {
+    "index": 5,
+    "text": "ஒரு பையை விவசாயி தாத்தாவுக்குக் கொடுத்துச்சு.",
+    "voice": "Jessica (cgSgspJ2msm6clMCkdW9)",
+    "model": "eleven_v3",
+    "audio": "C:\\project\\AI_video_Studio\\kid baa baa black sheep\\output\\voice_elevenlabs\\line_5.mp3"
+  },
+  {
+    "index": 6,
+    "text": "இன்னொரு பையை பாட்டிக்குக் கொடுத்துச்சு.",
+    "voice": "Jessica (cgSgspJ2msm6clMCkdW9)",
+    "model": "eleven_v3",
+    "audio": "C:\\project\\AI_video_Studio\\kid baa baa black sheep\\output\\voice_elevenlabs\\line_6.mp3"
+  },
+  {
+    "index": 7,
+    "text": "கடைசிப் பையை அந்தச் சின்னப் பையனுக்கே கொடுத்துச்சாம்!",
+    "voice": "Jessica (cgSgspJ2msm6clMCkdW9)",
+    "model": "eleven_v3",
+    "audio": "C:\\project\\AI_video_Studio\\kid baa baa black sheep\\output\\voice_elevenlabs\\line_7.mp3"
+  },
+  {
+    "index": 8,
+    "text": "அந்தப் பையன் ரொம்ப சந்தோஷமா வீட்டுக்குப் போனான்.",
+    "voice": "Jessica (cgSgspJ2msm6clMCkdW9)",
+    "model": "eleven_v3",
+    "audio": "C:\\project\\AI_video_Studio\\kid baa baa black sheep\\output\\voice_elevenlabs\\line_8.mp3"
+  },
+  {
+    "index": 9,
+    "text": "பார்த்தியா செல்லம்? நம்மகிட்ட இருக்கிறதைப் பகிர்ந்து கொடுத்தா எல்லாருக்கும் சந்தோஷம் கிடைக்கும்!",
+    "voice": "Jessica (cgSgspJ2msm6clMCkdW9)",
+    "model": "eleven_v3",
+    "audio": "C:\\project\\AI_video_Studio\\kid baa baa black sheep\\output\\voice_elevenlabs\\line_9.mp3"
+  }
+]

@@ -1,0 +1,146 @@
+{
+  "voice": "ElevenLabs Jessica (cgSgspJ2msm6clMCkdW9) - eleven_v3 (Tamil)",
+  "clipCount": 12,
+  "totalDurationSeconds": 44.04,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "clips": [
+    {
+      "clip": 1,
+      "sourceFile": "baa baa black sheep 1.mp4",
+      "start": 0.0,
+      "duration": 4.675
+    },
+    {
+      "clip": 2,
+      "sourceFile": "baa bba black sheep 2.mp4",
+      "start": 4.375,
+      "duration": 2.8
+    },
+    {
+      "clip": 3,
+      "sourceFile": "baa baa black sheep 3.mp4",
+      "start": 6.875,
+      "duration": 2.99
+    },
+    {
+      "clip": 4,
+      "sourceFile": "bab baa black sheep 4.mp4",
+      "start": 9.565,
+      "duration": 5.19
+    },
+    {
+      "clip": 5,
+      "sourceFile": "baa baa black sheep 5.mp4",
+      "start": 14.455,
+      "duration": 2.796
+    },
+    {
+      "clip": 6,
+      "sourceFile": "baa baa black sheep 6.mp4",
+      "start": 16.951,
+      "duration": 4.934
+    },
+    {
+      "clip": 7,
+      "sourceFile": "baa baa black sheep 7.mp4",
+      "start": 21.585,
+      "duration": 4.3
+    },
+    {
+      "clip": 8,
+      "sourceFile": "baa baa black sheep 8.mp4",
+      "start": 25.585,
+      "duration": 4.3
+    },
+    {
+      "clip": 9,
+      "sourceFile": "baa baa 9.mp4",
+      "start": 29.585,
+      "duration": 4.3
+    },
+    {
+      "clip": 10,
+      "sourceFile": "baa baa black sheep 10.mp4",
+      "start": 33.585,
+      "duration": 4.3
+    },
+    {
+      "clip": 11,
+      "sourceFile": "scene- 11.mp4",
+      "start": 37.585,
+      "duration": 2.678
+    },
+    {
+      "clip": 12,
+      "sourceFile": "baa baa black -12.mp4",
+      "start": 39.963,
+      "duration": 4.077
+    }
+  ],
+  "narration": [
+    {
+      "line": 1,
+      "voiceStart": 0.45,
+      "voiceEnd": 3.9,
+      "duration": 3.45,
+      "text": "செல்லக்குட்டி, அம்மா உனக்கு ஒரு அழகான கதை சொல்லட்டுமா?"
+    },
+    {
+      "line": 2,
+      "voiceStart": 4.75,
+      "voiceEnd": 9.49,
+      "duration": 4.74,
+      "text": "ஒரு அழகான கிராமத்துல பென்னின்னு ஒரு குட்டி கருப்பு ஆட்டுக்குட்டி இருந்துச்சாம்."
+    },
+    {
+      "line": 3,
+      "voiceStart": 9.94,
+      "voiceEnd": 14.38,
+      "duration": 4.44,
+      "text": "ஒரு நாள் ஒரு சின்னப் பையன் வந்து, “பென்னி, உன்கிட்ட கம்பளி இருக்கா?”ன்னு கேட்டான்."
+    },
+    {
+      "line": 4,
+      "voiceStart": 14.83,
+      "voiceEnd": 21.51,
+      "duration": 6.68,
+      "text": "அதுக்கு பென்னி சந்தோஷமா, “இருக்கே! இதோ பாரு… ஒண்ணு, ரெண்டு, மூணு!”ன்னு சொல்லுச்சாம்."
+    },
+    {
+      "line": 5,
+      "voiceStart": 21.96,
+      "voiceEnd": 24.27,
+      "duration": 2.31,
+      "text": "ஒரு பையை விவசாயி தாத்தாவுக்குக் கொடுத்துச்சு."
+    },
+    {
+      "line": 6,
+      "voiceStart": 25.96,
+      "voiceEnd": 28.02,
+      "duration": 2.06,
+      "text": "இன்னொரு பையை பாட்டிக்குக் கொடுத்துச்சு."
+    },
+    {
+      "line": 7,
+      "voiceStart": 29.96,
+      "voiceEnd": 32.67,
+      "duration": 2.71,
+      "text": "கடைசிப் பையை அந்தச் சின்னப் பையனுக்கே கொடுத்துச்சாம்!"
+    },
+    {
+      "line": 8,
+      "voiceStart": 33.96,
+      "voiceEnd": 36.26,
+      "duration": 2.3,
+      "text": "அந்தப் பையன் ரொம்ப சந்தோஷமா வீட்டுக்குப் போனான்."
+    },
+    {
+      "line": 9,
+      "voiceStart": 37.96,
+      "voiceEnd": 42.64,
+      "duration": 4.68,
+      "text": "பார்த்தியா செல்லம்? நம்மகிட்ட இருக்கிறதைப் பகிர்ந்து கொடுத்தா எல்லாருக்கும் சந்தோஷம் கிடைக்கும்!"
+    }
+  ]
+}

@@ -1,0 +1,783 @@
+{
+  "scenes": [
+    {
+      "scene": 1,
+      "videoFile": "video/scene_01.mp4",
+      "audioFile": "voice/scene_01.wav",
+      "text": "கண்ணா… இங்க பாரேன்! இந்தக் குட்டி ஆட்டுக்குட்டி எவ்வளவு அழகா இருக்கு பாரு!",
+      "startFrame": 0,
+      "durationInFrames": 157,
+      "voiceDelayFrames": 7,
+      "voiceDurationSec": 4.64,
+      "playbackRate": 1.0,
+      "words": [
+        {
+          "text": "கண்ணா…",
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "text": "இங்க",
+          "start": 0.8,
+          "end": 1.0
+        },
+        {
+          "text": "பாரேன்!",
+          "start": 1.04,
+          "end": 1.44
+        },
+        {
+          "text": "இந்தக்",
+          "start": 1.84,
+          "end": 2.133
+        },
+        {
+          "text": "குட்டி",
+          "start": 2.16,
+          "end": 2.48
+        },
+        {
+          "text": "ஆட்டுக்குட்டி",
+          "start": 2.64,
+          "end": 3.28
+        },
+        {
+          "text": "எவ்வளவு",
+          "start": 3.44,
+          "end": 3.68
+        },
+        {
+          "text": "அழகா",
+          "start": 3.84,
+          "end": 4.1
+        },
+        {
+          "text": "இருக்கு",
+          "start": 4.12,
+          "end": 4.32
+        },
+        {
+          "text": "பாரு!",
+          "start": 4.4,
+          "end": 4.72
+        }
+      ],
+      "gentleZoom": "in",
+      "sparkleLead": false
+    },
+    {
+      "scene": 2,
+      "videoFile": "video/scene_02.mp4",
+      "audioFile": "voice/scene_02.wav",
+      "text": "இதோட பேரு என்ன தெரியுமா? பென்னி! சரி… இப்போ கதைக்குள்ள போகலாமா?",
+      "startFrame": 157,
+      "durationInFrames": 182,
+      "voiceDelayFrames": 8,
+      "voiceDurationSec": 5.27,
+      "playbackRate": 1.0,
+      "words": [
+        {
+          "text": "இதோட",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "text": "பேரு",
+          "start": 0.4,
+          "end": 0.613
+        },
+        {
+          "text": "என்ன",
+          "start": 0.64,
+          "end": 0.76
+        },
+        {
+          "text": "தெரியுமா?",
+          "start": 0.8,
+          "end": 1.28
+        },
+        {
+          "text": "பென்னி!",
+          "start": 2.16,
+          "end": 3.04
+        },
+        {
+          "text": "சரி…",
+          "start": 3.2,
+          "end": 3.76
+        },
+        {
+          "text": "இப்போ",
+          "start": 3.919,
+          "end": 4.282
+        },
+        {
+          "text": "கதைக்குள்ள",
+          "start": 4.322,
+          "end": 4.762
+        },
+        {
+          "text": "போகலாமா?",
+          "start": 4.802,
+          "end": 5.362
+        }
+      ],
+      "gentleZoom": "in",
+      "sparkleLead": true
+    },
+    {
+      "scene": 3,
+      "videoFile": "video/scene_03.mp4",
+      "audioFile": "voice/scene_03.wav",
+      "text": "ஒரு அழகான கிராமத்துல, நம்ம பென்னி ரொம்ப சந்தோஷமா ஓடி விளையாடிட்டு இருந்துச்சாம்.",
+      "startFrame": 339,
+      "durationInFrames": 169,
+      "voiceDelayFrames": 16,
+      "voiceDurationSec": 4.72,
+      "playbackRate": 1.0,
+      "words": [
+        {
+          "text": "ஒரு",
+          "start": 0.0,
+          "end": 0.16
+        },
+        {
+          "text": "அழகான",
+          "start": 0.24,
+          "end": 0.68
+        },
+        {
+          "text": "கிராமத்துல,",
+          "start": 0.72,
+          "end": 1.6
+        },
+        {
+          "text": "நம்ம",
+          "start": 1.68,
+          "end": 1.88
+        },
+        {
+          "text": "பென்னி",
+          "start": 1.92,
+          "end": 2.32
+        },
+        {
+          "text": "ரொம்ப",
+          "start": 2.48,
+          "end": 2.721
+        },
+        {
+          "text": "சந்தோஷமா",
+          "start": 2.88,
+          "end": 3.56
+        },
+        {
+          "text": "ஓடி",
+          "start": 3.68,
+          "end": 3.84
+        },
+        {
+          "text": "விளையாடிட்டு",
+          "start": 3.92,
+          "end": 4.366
+        },
+        {
+          "text": "இருந்துச்சாம்.",
+          "start": 4.377,
+          "end": 5.6
+        }
+      ],
+      "gentleZoom": "pan",
+      "sparkleLead": false
+    },
+    {
+      "scene": 4,
+      "videoFile": "video/scene_04.mp4",
+      "audioFile": "voice/scene_04.wav",
+      "text": "அப்போ ஒரு சின்னப் பையன் வந்து, “பென்னி… உன்கிட்ட கொஞ்சம் கம்பளி இருக்கா?”ன்னு கேட்டான்.",
+      "startFrame": 508,
+      "durationInFrames": 166,
+      "voiceDelayFrames": 7,
+      "voiceDurationSec": 4.96,
+      "playbackRate": 1.0,
+      "words": [
+        {
+          "text": "அப்போ",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "text": "ஒரு",
+          "start": 0.4,
+          "end": 0.48
+        },
+        {
+          "text": "சின்னப்",
+          "start": 0.56,
+          "end": 0.864
+        },
+        {
+          "text": "பையன்",
+          "start": 0.88,
+          "end": 1.104
+        },
+        {
+          "text": "வந்து,",
+          "start": 1.12,
+          "end": 1.52
+        },
+        {
+          "text": "“பென்னி…",
+          "start": 1.8,
+          "end": 2.88
+        },
+        {
+          "text": "உன்கிட்ட",
+          "start": 2.9,
+          "end": 3.24
+        },
+        {
+          "text": "கொஞ்சம்",
+          "start": 3.28,
+          "end": 3.68
+        },
+        {
+          "text": "கம்பளி",
+          "start": 3.8,
+          "end": 4.08
+        },
+        {
+          "text": "இருக்கா?”ன்னு",
+          "start": 4.16,
+          "end": 4.613
+        },
+        {
+          "text": "கேட்டான்.",
+          "start": 4.64,
+          "end": 4.96
+        }
+      ],
+      "gentleZoom": "in",
+      "sparkleLead": false
+    },
+    {
+      "scene": 5,
+      "videoFile": "video/scene_05.mp4",
+      "audioFile": "voice/scene_05.wav",
+      "text": "உடனே பென்னி, “இருக்கே! எவ்வளவு இருக்குன்னு பாரேன்!”னு சொல்லுச்சாம்.",
+      "startFrame": 674,
+      "durationInFrames": 128,
+      "voiceDelayFrames": 7,
+      "voiceDurationSec": 3.69,
+      "playbackRate": 1.0,
+      "words": [
+        {
+          "text": "உடனே",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "text": "பென்னி,",
+          "start": 0.4,
+          "end": 1.2
+        },
+        {
+          "text": "“இருக்கே!",
+          "start": 1.24,
+          "end": 1.84
+        },
+        {
+          "text": "எவ்வளவு",
+          "start": 2.16,
+          "end": 2.4
+        },
+        {
+          "text": "இருக்குன்னு",
+          "start": 2.48,
+          "end": 2.773
+        },
+        {
+          "text": "பாரேன்!”னு",
+          "start": 2.8,
+          "end": 3.32
+        },
+        {
+          "text": "சொல்லுச்சாம்.",
+          "start": 3.36,
+          "end": 3.76
+        }
+      ],
+      "gentleZoom": "out",
+      "sparkleLead": false
+    },
+    {
+      "scene": 6,
+      "videoFile": "video/scene_06.mp4",
+      "audioFile": "voice/scene_06.wav",
+      "text": "கண்ணா… நாமளும் எண்ணலாமா? ஒண்ணு… ரெண்டு… மூணு!",
+      "startFrame": 802,
+      "durationInFrames": 184,
+      "voiceDelayFrames": 7,
+      "voiceDurationSec": 5.55,
+      "playbackRate": 1.0,
+      "words": [
+        {
+          "text": "கண்ணா…",
+          "start": 0.0,
+          "end": 0.8
+        },
+        {
+          "text": "நாமளும்",
+          "start": 0.96,
+          "end": 1.333
+        },
+        {
+          "text": "எண்ணலாமா?",
+          "start": 1.36,
+          "end": 2.64
+        },
+        {
+          "text": "ஒண்ணு…",
+          "start": 2.88,
+          "end": 3.68
+        },
+        {
+          "text": "ரெண்டு…",
+          "start": 3.84,
+          "end": 4.72
+        },
+        {
+          "text": "மூணு!",
+          "start": 4.88,
+          "end": 5.6
+        }
+      ],
+      "gentleZoom": "in",
+      "sparkleLead": false,
+      "hasCountPopups": true,
+      "countTimesSec": [
+        {
+          "num": 1,
+          "localSec": 2.88
+        },
+        {
+          "num": 2,
+          "localSec": 3.84
+        },
+        {
+          "num": 3,
+          "localSec": 4.88
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "videoFile": "video/scene_07.mp4",
+      "audioFile": "voice/scene_07.wav",
+      "text": "முதல் பையை விவசாயி தாத்தாவுக்குக் கொடுத்துச்சு. குளிருக்கு ஸ்வெட்டர் செய்யலாம்ல!",
+      "startFrame": 986,
+      "durationInFrames": 169,
+      "voiceDelayFrames": 7,
+      "voiceDurationSec": 5.06,
+      "playbackRate": 1.0,
+      "words": [
+        {
+          "text": "முதல்",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "text": "பையை",
+          "start": 0.48,
+          "end": 0.92
+        },
+        {
+          "text": "விவசாயி",
+          "start": 0.96,
+          "end": 1.547
+        },
+        {
+          "text": "தாத்தாவுக்குக்",
+          "start": 1.6,
+          "end": 2.06
+        },
+        {
+          "text": "கொடுத்துச்சு.",
+          "start": 2.079,
+          "end": 3.201
+        },
+        {
+          "text": "குளிருக்கு",
+          "start": 3.281,
+          "end": 3.841
+        },
+        {
+          "text": "ஸ்வெட்டர்",
+          "start": 3.921,
+          "end": 4.348
+        },
+        {
+          "text": "செய்யலாம்ல!",
+          "start": 4.401,
+          "end": 5.121
+        }
+      ],
+      "gentleZoom": "pan",
+      "sparkleLead": false
+    },
+    {
+      "scene": 8,
+      "videoFile": "video/scene_08.mp4",
+      "audioFile": "voice/scene_08.wav",
+      "text": "ரெண்டாவது பையைப் பாட்டிக்குக் கொடுத்துச்சு. பாட்டிக்கு ரொம்ப சந்தோஷம்!",
+      "startFrame": 1155,
+      "durationInFrames": 146,
+      "voiceDelayFrames": 7,
+      "voiceDurationSec": 4.3,
+      "playbackRate": 1.0,
+      "words": [
+        {
+          "text": "ரெண்டாவது",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "text": "பையைப்",
+          "start": 0.88,
+          "end": 1.253
+        },
+        {
+          "text": "பாட்டிக்குக்",
+          "start": 1.28,
+          "end": 1.72
+        },
+        {
+          "text": "கொடுத்துச்சு.",
+          "start": 1.733,
+          "end": 2.72
+        },
+        {
+          "text": "பாட்டிக்கு",
+          "start": 2.8,
+          "end": 3.307
+        },
+        {
+          "text": "ரொம்ப",
+          "start": 3.36,
+          "end": 3.76
+        },
+        {
+          "text": "சந்தோஷம்!",
+          "start": 3.84,
+          "end": 4.4
+        }
+      ],
+      "gentleZoom": "in",
+      "sparkleLead": false
+    },
+    {
+      "scene": 9,
+      "videoFile": "video/scene_09.mp4",
+      "audioFile": "voice/scene_09.wav",
+      "text": "கடைசிப் பை யாருக்குத் தெரியுமா? நம்ம குட்டிப் பையனுக்குத்தான்!",
+      "startFrame": 1301,
+      "durationInFrames": 115,
+      "voiceDelayFrames": 7,
+      "voiceDurationSec": 3.24,
+      "playbackRate": 1.0,
+      "words": [
+        {
+          "text": "கடைசிப்",
+          "start": 0.0,
+          "end": 0.453
+        },
+        {
+          "text": "பை",
+          "start": 0.48,
+          "end": 0.6
+        },
+        {
+          "text": "யாருக்குத்",
+          "start": 0.64,
+          "end": 0.94
+        },
+        {
+          "text": "தெரியுமா?",
+          "start": 0.96,
+          "end": 1.84
+        },
+        {
+          "text": "நம்ம",
+          "start": 2.0,
+          "end": 2.24
+        },
+        {
+          "text": "குட்டிப்",
+          "start": 2.319,
+          "end": 2.694
+        },
+        {
+          "text": "பையனுக்குத்தான்!",
+          "start": 2.721,
+          "end": 3.361
+        }
+      ],
+      "gentleZoom": "out",
+      "sparkleLead": false
+    },
+    {
+      "scene": 10,
+      "videoFile": "video/scene_10.mp4",
+      "audioFile": "voice/scene_10.wav",
+      "text": "“ரொம்ப நன்றி, பென்னி!”ன்னு சொல்லிட்டு, சந்தோஷமா வீட்டுக்குக் கிளம்பினான்.",
+      "startFrame": 1416,
+      "durationInFrames": 114,
+      "voiceDelayFrames": 7,
+      "voiceDurationSec": 3.21,
+      "playbackRate": 1.0,
+      "words": [
+        {
+          "text": "“ரொம்ப",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "text": "நன்றி,",
+          "start": 0.48,
+          "end": 0.72
+        },
+        {
+          "text": "பென்னி!”ன்னு",
+          "start": 0.8,
+          "end": 1.173
+        },
+        {
+          "text": "சொல்லிட்டு,",
+          "start": 1.2,
+          "end": 1.6
+        },
+        {
+          "text": "சந்தோஷமா",
+          "start": 1.839,
+          "end": 2.44
+        },
+        {
+          "text": "வீட்டுக்குக்",
+          "start": 2.48,
+          "end": 2.787
+        },
+        {
+          "text": "கிளம்பினான்.",
+          "start": 2.8,
+          "end": 3.28
+        }
+      ],
+      "gentleZoom": "pan",
+      "sparkleLead": false
+    },
+    {
+      "scene": 11,
+      "videoFile": "video/scene_11.mp4",
+      "audioFile": "voice/scene_11.wav",
+      "text": "எல்லாரோட சிரிப்பையும் பார்த்த பென்னிக்கு இன்னும் அதிகமா சந்தோஷம் வந்துச்சாம்!",
+      "startFrame": 1530,
+      "durationInFrames": 145,
+      "voiceDelayFrames": 8,
+      "voiceDurationSec": 4.02,
+      "playbackRate": 1.0,
+      "words": [
+        {
+          "text": "எல்லாரோட",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "text": "சிரிப்பையும்",
+          "start": 0.64,
+          "end": 1.1
+        },
+        {
+          "text": "பார்த்த",
+          "start": 1.12,
+          "end": 1.44
+        },
+        {
+          "text": "பென்னிக்கு",
+          "start": 1.52,
+          "end": 2.0
+        },
+        {
+          "text": "இன்னும்",
+          "start": 2.32,
+          "end": 2.66
+        },
+        {
+          "text": "அதிகமா",
+          "start": 2.72,
+          "end": 3.16
+        },
+        {
+          "text": "சந்தோஷம்",
+          "start": 3.2,
+          "end": 3.653
+        },
+        {
+          "text": "வந்துச்சாம்!",
+          "start": 3.68,
+          "end": 4.16
+        }
+      ],
+      "gentleZoom": "in",
+      "sparkleLead": false
+    },
+    {
+      "scene": 12,
+      "videoFile": "video/scene_12.mp4",
+      "audioFile": "voice/scene_12.wav",
+      "text": "பார்த்தியா கண்ணா? நம்மகிட்ட இருக்கிறதைப் பகிர்ந்து கொடுத்தா எல்லாருக்கும் சந்தோஷம்!",
+      "startFrame": 1675,
+      "durationInFrames": 153,
+      "voiceDelayFrames": 16,
+      "voiceDurationSec": 4.21,
+      "playbackRate": 1.0,
+      "words": [
+        {
+          "text": "பார்த்தியா",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "text": "கண்ணா?",
+          "start": 0.48,
+          "end": 1.12
+        },
+        {
+          "text": "நம்மகிட்ட",
+          "start": 1.28,
+          "end": 1.64
+        },
+        {
+          "text": "இருக்கிறதைப்",
+          "start": 1.68,
+          "end": 2.12
+        },
+        {
+          "text": "பகிர்ந்து",
+          "start": 2.16,
+          "end": 2.507
+        },
+        {
+          "text": "கொடுத்தா",
+          "start": 2.56,
+          "end": 3.12
+        },
+        {
+          "text": "எல்லாருக்கும்",
+          "start": 3.2,
+          "end": 3.8
+        },
+        {
+          "text": "சந்தோஷம்!",
+          "start": 3.84,
+          "end": 4.32
+        }
+      ],
+      "gentleZoom": "out",
+      "sparkleLead": false
+    },
+    {
+      "scene": 13,
+      "videoFile": "video/scene_13.mp4",
+      "audioFile": "voice/scene_13.wav",
+      "text": "இன்னொரு அழகான கதையோட மீண்டும் சந்திப்போம்! பை பை செல்லங்களே!",
+      "startFrame": 1828,
+      "durationInFrames": 142,
+      "voiceDelayFrames": 7,
+      "voiceDurationSec": 4.16,
+      "playbackRate": 1.0,
+      "words": [
+        {
+          "text": "இன்னொரு",
+          "start": 0.0,
+          "end": 0.427
+        },
+        {
+          "text": "அழகான",
+          "start": 0.48,
+          "end": 0.92
+        },
+        {
+          "text": "கதையோட",
+          "start": 0.96,
+          "end": 1.6
+        },
+        {
+          "text": "மீண்டும்",
+          "start": 1.76,
+          "end": 2.12
+        },
+        {
+          "text": "சந்திப்போம்!",
+          "start": 2.16,
+          "end": 3.04
+        },
+        {
+          "text": "பை",
+          "start": 3.2,
+          "end": 3.32
+        },
+        {
+          "text": "பை",
+          "start": 3.36,
+          "end": 3.48
+        },
+        {
+          "text": "செல்லங்களே!",
+          "start": 3.52,
+          "end": 4.24
+        }
+      ],
+      "gentleZoom": "out",
+      "sparkleLead": false
+    },
+    {
+      "scene": 14,
+      "videoFile": null,
+      "audioFile": "voice/scene_14.wav",
+      "text": "Story Wonder World!",
+      "startFrame": 1970,
+      "durationInFrames": 90,
+      "voiceDelayFrames": 8,
+      "voiceDurationSec": 1.47,
+      "playbackRate": 1.0,
+      "words": [
+        {
+          "text": "Story",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "text": "Wonder",
+          "start": 0.537,
+          "end": 0.88
+        },
+        {
+          "text": "World!",
+          "start": 0.96,
+          "end": 1.6
+        }
+      ],
+      "gentleZoom": "in",
+      "sparkleLead": false
+    }
+  ],
+  "totalFrames": 2060,
+  "portalInStartFrame": 339,
+  "portalInDurationFrames": 30,
+  "portalOutStartFrame": 1660,
+  "portalOutDurationFrames": 30,
+  "portalCenterX": 540,
+  "portalCenterY": 1114,
+  "logoFile": "logo.png",
+  "showCaptions": false
+}

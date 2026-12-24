@@ -1,0 +1,98 @@
+{
+  "voice": "Microsoft Azure Neural ta-IN-PallaviNeural (consistent female Tamil storyteller)",
+  "totalDurationSeconds": 53.98,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "scenes": [
+    {
+      "scene": 1,
+      "sourceClip": "baa baa black sheep 1.mp4",
+      "sceneStart": 0.0,
+      "sceneDuration": 5.215,
+      "voiceStart": 0.45,
+      "voiceEnd": 4.59,
+      "voiceDuration": 4.14,
+      "text": "செல்லக்குட்டி, அம்மா உனக்கு ஒரு அழகான கதை சொல்லட்டுமா?"
+    },
+    {
+      "scene": 2,
+      "sourceClip": "bab baa black sheep 2.mp4",
+      "sceneStart": 4.865,
+      "sceneDuration": 6.35,
+      "voiceStart": 5.34,
+      "voiceEnd": 10.59,
+      "voiceDuration": 5.25,
+      "text": "ஒரு அழகான கிராமத்துல பென்னின்னு ஒரு குட்டி கருப்பு ஆட்டுக்குட்டி இருந்துச்சாம்."
+    },
+    {
+      "scene": 3,
+      "sourceClip": "baa baa black sheep 3.mp4",
+      "sceneStart": 10.865,
+      "sceneDuration": 7.37,
+      "voiceStart": 11.34,
+      "voiceEnd": 17.61,
+      "voiceDuration": 6.27,
+      "text": "ஒரு நாள் ஒரு சின்னப் பையன் வந்து, “பென்னி, உன்கிட்ட கம்பளி இருக்கா?”ன்னு கேட்டான்."
+    },
+    {
+      "scene": 4,
+      "sourceClip": "baa baa black sheep 4.mp4",
+      "sceneStart": 17.885,
+      "sceneDuration": 10.44,
+      "voiceStart": 18.36,
+      "voiceEnd": 27.7,
+      "voiceDuration": 9.34,
+      "text": "அதுக்கு பென்னி சந்தோஷமா, “இருக்கே! இதோ பாரு… ஒண்ணு, ரெண்டு, மூணு!”ன்னு சொல்லுச்சாம்."
+    },
+    {
+      "scene": 5,
+      "sourceClip": "baa baa black sheep 5.mp4",
+      "sceneStart": 27.975,
+      "sceneDuration": 4.61,
+      "voiceStart": 28.45,
+      "voiceEnd": 31.46,
+      "voiceDuration": 3.01,
+      "text": "ஒரு பையை விவசாயி தாத்தாவுக்குக் கொடுத்துச்சு."
+    },
+    {
+      "scene": 6,
+      "sourceClip": "baa baa black sheep 6.mp4",
+      "sceneStart": 32.235,
+      "sceneDuration": 4.5,
+      "voiceStart": 32.71,
+      "voiceEnd": 35.0,
+      "voiceDuration": 2.29,
+      "text": "இன்னொரு பையை பாட்டிக்குக் கொடுத்துச்சு."
+    },
+    {
+      "scene": 7,
+      "sourceClip": "baa baa 7.mp4",
+      "sceneStart": 36.385,
+      "sceneDuration": 4.9,
+      "voiceStart": 36.86,
+      "voiceEnd": 40.16,
+      "voiceDuration": 3.3,
+      "text": "கடைசிப் பையை அந்தச் சின்னப் பையனுக்கே கொடுத்துச்சாம்!"
+    },
+    {
+      "scene": 8,
+      "sourceClip": "baa baa black sheep 8.mp4",
+      "sceneStart": 40.935,
+      "sceneDuration": 5.0,
+      "voiceStart": 41.41,
+      "voiceEnd": 44.81,
+      "voiceDuration": 3.4,
+      "text": "அந்தப் பையன் ரொம்ப சந்தோஷமா வீட்டுக்குப் போனான்."
+    },
+    {
+      "scene": 9,
+      "sourceClip": "scene-9.mp4",
+      "sceneStart": 45.585,
+      "sceneDuration": 8.395,
+      "voiceStart": 46.06,
+      "voiceEnd": 52.88,
+      "voiceDuration": 6.82,
+      "text": "பார்த்தியா செல்லம்? நம்மகிட்ட இருக்கிறதைப் பகிர்ந்து கொடுத்தா எல்லாருக்கும் சந்தோஷம் கிடைக்கும்!"
+    }
+  ]
+}
