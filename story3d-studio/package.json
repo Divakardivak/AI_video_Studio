@@ -1,0 +1,32 @@
+{
+  "name": "story3d-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Code-based procedural 3D animation production engine (Three.js + React Three Fiber + Drei + Remotion + FFmpeg/NVENC) — Blender optional.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "studio": "remotion studio src/Root.jsx --port=3130",
+    "render": "node scripts/render.mjs",
+    "render:sheep": "node scripts/render.mjs --storyboard storyboards/sheep-demo-10s.json",
+    "render:showcase": "node scripts/render.mjs --storyboard storyboards/farm-village-full.json",
+    "audio:sheep": "python scripts/generate-audio.py",
+    "verify": "node scripts/benchmark-verify.mjs",
+    "skills:add": "remotion skills add"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-tamil": "^5.2.0",
+    "@react-three/drei": "^10.0.0",
+    "@react-three/fiber": "^9.1.2",
+    "@remotion/bundler": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "@remotion/three": "4.0.550",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.550",
+    "three": "^0.175.0"
+  }
+}

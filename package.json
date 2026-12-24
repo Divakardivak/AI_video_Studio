@@ -32,5 +32,11 @@
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.57.0",
     "vitest": "^4.0.0"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/three": "^4.0.551",
+    "three": "^0.188.0"
   }
 }

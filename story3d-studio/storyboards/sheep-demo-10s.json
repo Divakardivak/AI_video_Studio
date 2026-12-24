@@ -1,0 +1,100 @@
+{
+  "id": "sheep-demo-10s",
+  "title": "3D Sheep Walking & Eating Grass (10s Demo)",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "scenes": [
+    {
+      "id": "scene-01-sheep-meadow",
+      "title": "Meadow Walk, Eat & Look",
+      "durationSec": 10,
+      "environment": "farmland",
+      "lighting": "morning",
+      "showCrops": true,
+      "showFence": true,
+      "camera": {
+        "mode": "path",
+        "fov": 36,
+        "handheld": 0.025,
+        "path": [
+          [-4.2, 2.0, 6.0],
+          [-0.8, 1.65, 5.2],
+          [1.6, 1.4, 4.4],
+          [3.6, 1.55, 3.3]
+        ],
+        "targetPath": [
+          [-1.8, 0.85, 1.6],
+          [-0.2, 0.76, 1.3],
+          [0.3, 0.58, 1.15],
+          [0.25, 0.82, 1.15]
+        ]
+      },
+      "entities": [
+        {
+          "id": "hero-sheep",
+          "type": "sheep",
+          "woolColor": "#F6F2E7",
+          "faceColor": "#3A3533",
+          "hasBell": true,
+          "seed": 1,
+          "path": [
+            [-2.8, 0, 1.7],
+            [0.25, 0, 1.15]
+          ],
+          "actions": [
+            { "type": "walk", "start": 0.0, "end": 4.2, "speed": 1.55 },
+            { "type": "eat", "start": 4.2, "end": 7.4 },
+            { "type": "look", "start": 7.4, "end": 10.0, "mode": "curious" }
+          ]
+        },
+        {
+          "id": "bg-sheep",
+          "type": "sheep",
+          "position": [-2.8, 0, -2.5],
+          "rotationY": 0.85,
+          "scale": 0.86,
+          "woolColor": "#EDE7D8",
+          "faceColor": "#463E3A",
+          "seed": 7,
+          "actions": [
+            { "type": "eat", "start": 0.0, "end": 5.5 },
+            { "type": "look", "start": 5.5, "end": 10.0, "mode": "curious" }
+          ]
+        },
+        { "id": "grass", "type": "grass", "count": 560, "flowerCount": 48, "areaWidth": 24, "areaDepth": 16, "centerZ": 0.5 },
+        { "id": "river", "type": "river", "position": [0, 0.025, -8.5], "rotationY": 1.57, "width": 2.8, "length": 60 },
+        { "id": "trees", "type": "trees", "count": 18, "areaRadius": 21, "minRadius": 11.2 },
+        { "id": "house", "type": "house", "position": [6.8, 0, -13.2], "rotationY": -0.42, "scale": 1.1 },
+        { "id": "birds", "type": "birds", "count": 5, "center": [0.5, 5.1, -5.0], "radius": 7.5 }
+      ],
+      "audio": {
+        "music": "audio/meadow_music.wav",
+        "musicVolume": 0.16,
+        "narration": [
+          { "src": "audio/sheep_narration_ta.wav", "start": 0.4, "end": 4.5, "volume": 1.0 },
+          { "src": "audio/sheep_narration_en.wav", "start": 5.2, "end": 9.4, "volume": 0.92 }
+        ],
+        "sfx": [
+          { "src": "audio/sfx_meadow_ambience.wav", "start": 0.0, "end": 10.0, "duration": 10.0, "volume": 0.22 },
+          { "src": "audio/sfx_sheep_baa.wav", "start": 7.35, "duration": 1.1, "volume": 0.55 }
+        ]
+      },
+      "captionMode": "bilingual",
+      "captions": [
+        {
+          "start": 0.4,
+          "end": 4.7,
+          "ta": "பச்சை வயலில் குட்டி ஆட்டுக்குட்டி நடந்து புல் மேய்கிறது.",
+          "en": "The little sheep walks through the green farmland and grazes."
+        },
+        {
+          "start": 5.2,
+          "end": 9.6,
+          "ta": "பின்னர் தலையை உயர்த்தி சுற்றிலும் அழகாகப் பார்க்கிறது!",
+          "en": "Then it lifts its head and looks around happily!"
+        }
+      ]
+    }
+  ]
+}

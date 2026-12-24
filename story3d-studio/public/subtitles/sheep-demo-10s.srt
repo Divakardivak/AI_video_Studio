@@ -1,0 +1,9 @@
+1
+00:00:00,400 --> 00:00:05,600
+பச்சை வயலில் குட்டி ஆட்டுக்குட்டி நடந்து புல் மேய்கிறது.
+The little sheep walks through the green farmland and grazes.
+
+2
+00:00:05,900 --> 00:00:09,600
+பின்னர் தலையை உயர்த்தி சுற்றிலும் அழகாகப் பார்க்கிறது!
+Then it lifts its head and looks around happily!

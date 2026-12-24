@@ -1,0 +1,58 @@
+{
+  "id": "farm-village-full",
+  "title": "Story3D Village Showcase (All 12 Components)",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "scenes": [
+    {
+      "id": "scene-01-farmland-friends",
+      "title": "Farmland Friends & Tractor",
+      "durationSec": 6,
+      "environment": "farmland",
+      "lighting": "golden",
+      "camera": {
+        "mode": "orbit",
+        "orbitRadius": 11.5,
+        "orbitHeight": 3.4,
+        "orbitStartAngle": -0.45,
+        "orbitEndAngle": 0.55,
+        "targetFrom": [0, 1.1, -1]
+      },
+      "entities": [
+        { "id": "sheep-1", "type": "sheep", "position": [-0.6, 0, 1.4], "woolColor": "#2E2E33", "faceColor": "#1E1E22", "hasBell": true, "actions": [{ "type": "jump", "start": 1.5, "end": 2.7, "height": 0.85 }] },
+        { "id": "farmer-1", "type": "farmer", "position": [1.5, 0, 1.0], "rotationY": -0.55, "speaking": true, "actions": [{ "type": "wave", "start": 0, "end": 6 }] },
+        { "id": "elephant-1", "type": "elephant", "position": [-4.2, 0, -1.6], "rotationY": 0.6, "actions": [{ "type": "talk", "start": 0, "end": 6 }] },
+        { "id": "monkey-1", "type": "monkey", "position": [3.6, 0, -0.4], "rotationY": -0.65, "actions": [{ "type": "wave", "start": 0, "end": 6 }] },
+        { "id": "tractor-1", "type": "tractor", "position": [-6.5, 0, 2.8], "rotationY": 1.57, "speed": 0.85 },
+        { "id": "grass-1", "type": "grass", "count": 360, "flowerCount": 30 },
+        { "id": "river-1", "type": "river", "position": [0, 0.025, -8.5] },
+        { "id": "trees-1", "type": "trees", "count": 18, "areaRadius": 22, "minRadius": 9.5 },
+        { "id": "house-1", "type": "house", "position": [6.8, 0, -10.5], "rotationY": -0.4 },
+        { "id": "birds-1", "type": "birds", "count": 6, "center": [0, 5.2, -3.5], "radius": 8.0 }
+      ],
+      "captions": [
+        { "start": 0.3, "end": 5.5, "ta": "எல்லா 3D கதாபாத்திரங்களும் கிராமமும் ஒன்றாக!", "en": "All reusable 3D characters, machinery, and environments together!" }
+      ]
+    },
+    {
+      "id": "scene-02-forest-walk",
+      "title": "Forest River Stroll",
+      "durationSec": 5,
+      "environment": "forest",
+      "lighting": "forest",
+      "camera": {
+        "mode": "track",
+        "positionFrom": [-4.5, 2.5, 7.0],
+        "positionTo": [3.5, 2.2, 6.2],
+        "targetFrom": [0, 1.0, -1.0],
+        "targetTo": [0.5, 1.0, -1.0]
+      },
+      "entities": [
+        { "id": "elephant-f", "type": "elephant", "position": [-1.8, 0, -1.5], "rotationY": 0.3, "actions": [{ "type": "walk", "start": 0, "end": 5 }] },
+        { "id": "monkey-f", "type": "monkey", "position": [2.2, 0, 0.5], "rotationY": -0.4, "actions": [{ "type": "jump", "start": 1.0, "end": 2.2 }] },
+        { "id": "birds-f", "type": "birds", "count": 6, "center": [0, 5.2, -3.0], "radius": 6.0 }
+      ]
+    }
+  ]
+}
